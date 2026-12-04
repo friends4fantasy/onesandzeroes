@@ -103,19 +103,38 @@
         if (!items.length) return;
         var limit = parseInt(latestList && latestList.getAttribute('data-limit'), 10) || 6;
         if (latestList) {
-          latestList.textContent = '';
-          items.slice(0, limit).forEach(function (it) {
-            var li = el('li');
-            var a = el('a');
-            a.href = safeUrl(it.url);
-            var external = it.source && it.source !== 'onesandzeroes';
-            if (external) { a.target = '_blank'; a.rel = 'noopener'; }
-            a.appendChild(el('span', 'title', it.title));
-            var meta = (external ? 'via ' + it.source : (it.author || 'Staff')) + ' · ' + timeAgo(it.published);
-            a.appendChild(el('span', 'meta', meta));
-            li.appendChild(a);
-            latestList.appendChild(li);
-          });
+          var size = parseInt(latestList.getAttribute('data-page-size'), 10) || 5;
+          var pool = items.slice(0, limit);
+          var pages = Math.max(1, Math.ceil(pool.length / size));
+          var page = 0;
+          var pager = document.getElementById('latest-pager');
+          var prev = document.getElementById('latest-prev');
+          var next = document.getElementById('latest-next');
+          var count = document.getElementById('latest-count');
+          var render = function () {
+            latestList.textContent = '';
+            pool.slice(page * size, page * size + size).forEach(function (it) {
+              var li = el('li');
+              var a = el('a');
+              a.href = safeUrl(it.url);
+              var external = it.source && it.source !== 'onesandzeroes';
+              if (external) { a.target = '_blank'; a.rel = 'noopener'; }
+              a.appendChild(el('span', 'title', it.title));
+              var meta = (external ? 'via ' + it.source : (it.author || 'Staff')) + ' · ' + timeAgo(it.published);
+              a.appendChild(el('span', 'meta', meta));
+              li.appendChild(a);
+              latestList.appendChild(li);
+            });
+            if (count) count.textContent = (page + 1) + ' / ' + pages;
+            if (prev) prev.disabled = page === 0;
+            if (next) next.disabled = page >= pages - 1;
+          };
+          if (pager && pages > 1) {
+            pager.hidden = false;
+            prev.addEventListener('click', function () { if (page > 0) { page--; render(); } });
+            next.addEventListener('click', function () { if (page < pages - 1) { page++; render(); } });
+          }
+          render();
         }
         if (strip) {
           strip.textContent = '';
