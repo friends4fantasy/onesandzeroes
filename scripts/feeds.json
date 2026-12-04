@@ -97,16 +97,6 @@
       ]
     },
     {
-      "name": "FAA NAS Status",
-      "type": "nas",
-      "category": "Aviation",
-      "max": 3,
-      "enabled": true,
-      "urls": [
-        "https://nasstatus.faa.gov/api/airport-status-information"
-      ]
-    },
-    {
       "name": "AWS Health",
       "type": "rss",
       "category": "Cloud & Outages",
