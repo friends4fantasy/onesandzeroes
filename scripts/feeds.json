@@ -129,16 +129,6 @@
       "max": 4
     },
     {
-      "name": "Ars Technica Security",
-      "type": "rss",
-      "category": "Independent",
-      "enabled": true,
-      "urls": [
-        "https://feeds.arstechnica.com/arstechnica/security"
-      ],
-      "max": 4
-    },
-    {
       "name": "Schneier on Security",
       "type": "rss",
       "category": "Independent",
