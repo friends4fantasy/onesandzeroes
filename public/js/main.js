@@ -128,6 +128,21 @@
             strip.appendChild(a);
           });
         }
+        document.querySelectorAll('.topic-links[data-category]').forEach(function (box) {
+          var cats = box.getAttribute('data-category').split('|');
+          var picks = items.filter(function (it) { return cats.indexOf(it.category) !== -1; }).slice(0, 3);
+          if (!picks.length) return; /* keep the official-source link */
+          var fallback = box.querySelector('a');
+          box.textContent = '';
+          picks.forEach(function (it) {
+            var a = el('a', null, it.title.replace(/^Actively exploited: /, ''));
+            a.href = safeUrl(it.url);
+            if (it.source !== 'onesandzeroes') { a.target = '_blank'; a.rel = 'noopener'; }
+            a.title = 'via ' + it.source + ' · ' + timeAgo(it.published);
+            box.appendChild(a);
+          });
+          if (fallback && fallback.getAttribute('href').charAt(0) !== '#') box.appendChild(fallback);
+        });
         if (status && data.updated) status.textContent = 'Feed updated ' + timeAgo(data.updated);
       })
       .catch(function () { /* keep the static fallback already in the page */ });
