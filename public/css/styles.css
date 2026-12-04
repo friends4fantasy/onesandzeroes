@@ -124,7 +124,7 @@ button, input, textarea, select { font: inherit; color: inherit; }
 main { display: block; padding: 28px 0 72px; }
 .cover-row { display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start; }
 .cover {
-  flex: 999 1 640px; min-width: 0; height: 520px; overflow: hidden; padding: 36px;
+  flex: 999 1 640px; min-width: 0; height: 400px; overflow: hidden; padding: 32px;
   background: var(--ink); color: var(--paper);
   display: flex; flex-direction: column; justify-content: flex-end;
   background-size: cover; background-position: center; position: relative;
@@ -136,9 +136,9 @@ main { display: block; padding: 28px 0 72px; }
 .cover > * { position: relative; }
 .cover h1 {
   margin: 10px 0 14px; font-family: var(--font-display); font-weight: 800;
-  font-size: clamp(34px, 4.2vw, 54px); line-height: 1; letter-spacing: -0.03em; max-width: 780px;
+  font-size: clamp(28px, 3.4vw, 44px); line-height: 1; letter-spacing: -0.03em; max-width: 780px;
 }
-.cover p { margin: 0 0 16px; font-size: 18px; line-height: 1.55; color: var(--stone); max-width: 620px; }
+.cover p { margin: 0 0 14px; font-size: 17px; line-height: 1.55; color: var(--stone); max-width: 620px; }
 .cover .meta { color: #A39C8F; }
 
 .latest { flex: 1 1 340px; min-width: 0; }
@@ -343,7 +343,7 @@ legend { font-size: 14px; font-weight: 600; margin-bottom: 8px; }
   .primary-nav a { display: block; padding: 12px 0; border-top: 1px solid var(--stone); font-size: 16px; }
   .header-actions .btn { display: none; }
   .news-strip a:not(:first-of-type):not(.more) { display: none; }
-  .cover { height: 460px; padding: 22px; }
+  .cover { height: 380px; padding: 22px; }
   .tab-desc { margin-left: 0; width: 100%; }
   .series { min-height: 0; padding: 24px; }
   .topic-name { flex-basis: 100%; }
