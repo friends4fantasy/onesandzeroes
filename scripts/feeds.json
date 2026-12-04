@@ -1,6 +1,6 @@
 {
-  "_readme": "Sources the news aggregator pulls from. Set enabled:false to pause one. Optional max: items per source (overrides maxPerSource). type: rss (RSS or Atom) or kev (CISA Known Exploited Vulnerabilities JSON). 'urls' are tried in order until one works. Check the GitHub Action log after the first run: any feed that failed is listed there.",
-  "maxItems": 60,
+  "_readme": "Sources the news aggregator pulls from. Set enabled:false to pause one. Optional max: items per source (overrides maxPerSource). Optional keywords: a regular expression; only headlines matching it are kept. type: rss (RSS or Atom), kev (CISA Known Exploited Vulnerabilities JSON) or nas (FAA National Airspace System status XML). 'urls' are tried in order until one works. Check the GitHub Action log after each run: any feed that failed is listed there.",
+  "maxItems": 80,
   "maxPerSource": 8,
   "maxAgeDays": 14,
   "own": [
@@ -10,13 +10,6 @@
       "category": "Analysis",
       "author": "[Author name]",
       "published": "2026-12-04T16:30:00Z"
-    },
-    {
-      "title": "One VPN flaw. A month of intrusions. Five decisions that would have stopped it.",
-      "url": "/articles/one-vpn-flaw.html",
-      "category": "From the Field",
-      "author": "[Author name]",
-      "published": "2026-12-04T13:00:00Z"
     }
   ],
   "sources": [
@@ -101,6 +94,67 @@
       "enabled": true,
       "urls": [
         "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml"
+      ]
+    },
+    {
+      "name": "FAA NAS Status",
+      "type": "nas",
+      "category": "Aviation",
+      "max": 3,
+      "enabled": true,
+      "urls": [
+        "https://nasstatus.faa.gov/api/airport-status-information"
+      ]
+    },
+    {
+      "name": "AWS Health",
+      "type": "rss",
+      "category": "Cloud & Outages",
+      "max": 3,
+      "enabled": true,
+      "urls": [
+        "https://status.aws.amazon.com/rss/all.rss"
+      ]
+    },
+    {
+      "name": "Azure Status",
+      "type": "rss",
+      "category": "Cloud & Outages",
+      "max": 3,
+      "enabled": true,
+      "urls": [
+        "https://azure.status.microsoft/en-us/status/feed/"
+      ]
+    },
+    {
+      "name": "Google Cloud Status",
+      "type": "rss",
+      "category": "Cloud & Outages",
+      "max": 3,
+      "enabled": true,
+      "urls": [
+        "https://status.cloud.google.com/en/feed.atom"
+      ]
+    },
+    {
+      "name": "GitHub Status",
+      "type": "rss",
+      "category": "Cloud & Outages",
+      "max": 3,
+      "enabled": true,
+      "urls": [
+        "https://www.githubstatus.com/history.atom"
+      ]
+    },
+    {
+      "name": "Banking Dive",
+      "type": "rss",
+      "category": "Banking",
+      "max": 5,
+      "enabled": true,
+      "keywords": "cyber|breach|hack|ransom|outage|disrupt|fraud|attack|incident|bug|down|scam|security|failure",
+      "urls": [
+        "https://www.bankingdive.com/feeds/news/"
       ]
     }
   ]
