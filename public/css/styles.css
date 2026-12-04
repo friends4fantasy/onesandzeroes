@@ -146,9 +146,15 @@ main { display: block; padding: 28px 0 72px; }
 .story-list { list-style: none; margin: 0; padding: 0; }
 .story-list li { border-bottom: 1px solid var(--stone); }
 .story-list a { display: block; padding: 13px 0; }
+.latest .story-list a { height: 92px; overflow: hidden; }
 .story-list .title { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: 16px; font-weight: 700; line-height: 1.35; }
 .story-list .meta { display: block; margin-top: 4px; }
 .feed-status { font-size: 12px; color: var(--slate); margin-top: 8px; }
+.pager { display: flex; align-items: center; gap: 12px; margin-top: 14px; }
+.pager[hidden] { display: none; }
+.pager .icon-btn:disabled { opacity: .3; cursor: default; }
+.pager .icon-btn:not(:disabled):hover { background: var(--ink); color: var(--paper); }
+.pager-count { font-size: 14px; font-weight: 700; min-width: 3.5ch; text-align: center; }
 
 /* ---------- Learn tabs ---------- */
 .tabs { display: flex; gap: 8px; flex-wrap: wrap; }
