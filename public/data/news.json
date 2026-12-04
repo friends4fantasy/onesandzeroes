@@ -1,0 +1,35 @@
+{
+  "updated": "2026-12-04T14:55:51.714Z",
+  "count": 4,
+  "items": [
+    {
+      "title": "One VPN flaw. A month of intrusions. Five decisions that would have stopped it.",
+      "url": "/articles/one-vpn-flaw.html",
+      "category": "From the Field",
+      "author": "[Author name]",
+      "published": "2026-12-04T13:00:00Z",
+      "source": "onesandzeroes"
+    },
+    {
+      "title": "Actively exploited: Acronis Acronis Backup Incorrect Authorization Vulnerability (CVE-2026-87887)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
+      "source": "CISA KEV",
+      "category": "Exploited",
+      "published": "2026-12-03T12:00:00.000Z"
+    },
+    {
+      "title": "Actively exploited: TYPO3 CMS Information Disclosure Vulnerability (CVE-2026-125160)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+      "source": "CISA KEV",
+      "category": "Exploited",
+      "published": "2026-11-30T12:00:00.000Z"
+    },
+    {
+      "title": "Actively exploited: Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability (CVE-2026-61500)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+      "source": "CISA KEV",
+      "category": "Exploited",
+      "published": "2026-11-30T12:00:00.000Z"
+    }
+  ]
+}

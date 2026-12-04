@@ -1,0 +1,36 @@
+{
+  "_readme": "Sources the news aggregator pulls from. Set enabled:false to pause one. Optional max: items per source (overrides maxPerSource). type: rss (RSS or Atom) or kev (CISA Known Exploited Vulnerabilities JSON). 'urls' are tried in order until one works. Check the GitHub Action log after the first run: any feed that failed is listed there.",
+  "maxItems": 60,
+  "maxPerSource": 8,
+  "maxAgeDays": 14,
+  "own": [
+    {
+      "title": "One VPN flaw. A month of intrusions. Five decisions that would have stopped it.",
+      "url": "/articles/one-vpn-flaw.html",
+      "category": "From the Field",
+      "author": "[Author name]",
+      "published": "2026-12-04T13:00:00Z"
+    }
+  ],
+  "sources": [
+    {
+      "name": "CISA KEV",
+      "type": "kev",
+      "category": "Exploited",
+      "max": 3,
+      "enabled": true,
+      "urls": [
+        "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+        "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json"
+      ]
+    },
+    { "name": "BleepingComputer", "type": "rss", "category": "News", "enabled": true, "urls": ["https://www.bleepingcomputer.com/feed/"] },
+    { "name": "The Record", "type": "rss", "category": "News", "enabled": true, "urls": ["https://therecord.media/feed"] },
+    { "name": "SecurityWeek", "type": "rss", "category": "News", "enabled": true, "urls": ["https://www.securityweek.com/feed/"] },
+    { "name": "Krebs on Security", "type": "rss", "category": "Research", "enabled": true, "urls": ["https://krebsonsecurity.com/feed/"] },
+    { "name": "Dark Reading", "type": "rss", "category": "News", "enabled": true, "urls": ["https://www.darkreading.com/rss.xml"] },
+    { "name": "The Hacker News", "type": "rss", "category": "News", "enabled": true, "urls": ["https://feeds.feedburner.com/TheHackersNews"] },
+    { "name": "Microsoft Security", "type": "rss", "category": "Vendors", "enabled": true, "urls": ["https://www.microsoft.com/en-us/security/blog/feed/"] },
+    { "name": "NCSC (UK)", "type": "rss", "category": "Advisories", "enabled": true, "urls": ["https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml"] }
+  ]
+}
