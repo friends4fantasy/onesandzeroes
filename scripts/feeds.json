@@ -5,6 +5,13 @@
   "maxAgeDays": 14,
   "own": [
     {
+      "title": "No, RSA-2048 wasn't broken. Here's what actually changed — and what to do this quarter.",
+      "url": "/articles/rsa-2048-rumor.html",
+      "category": "Analysis",
+      "author": "[Author name]",
+      "published": "2026-12-04T16:30:00Z"
+    },
+    {
       "title": "One VPN flaw. A month of intrusions. Five decisions that would have stopped it.",
       "url": "/articles/one-vpn-flaw.html",
       "category": "From the Field",
@@ -24,13 +31,77 @@
         "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json"
       ]
     },
-    { "name": "BleepingComputer", "type": "rss", "category": "News", "enabled": true, "urls": ["https://www.bleepingcomputer.com/feed/"] },
-    { "name": "The Record", "type": "rss", "category": "News", "enabled": true, "urls": ["https://therecord.media/feed"] },
-    { "name": "SecurityWeek", "type": "rss", "category": "News", "enabled": true, "urls": ["https://www.securityweek.com/feed/"] },
-    { "name": "Krebs on Security", "type": "rss", "category": "Research", "enabled": true, "urls": ["https://krebsonsecurity.com/feed/"] },
-    { "name": "Dark Reading", "type": "rss", "category": "News", "enabled": true, "urls": ["https://www.darkreading.com/rss.xml"] },
-    { "name": "The Hacker News", "type": "rss", "category": "News", "enabled": true, "urls": ["https://feeds.feedburner.com/TheHackersNews"] },
-    { "name": "Microsoft Security", "type": "rss", "category": "Vendors", "enabled": true, "urls": ["https://www.microsoft.com/en-us/security/blog/feed/"] },
-    { "name": "NCSC (UK)", "type": "rss", "category": "Advisories", "enabled": true, "urls": ["https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml"] }
+    {
+      "name": "BleepingComputer",
+      "type": "rss",
+      "category": "News",
+      "enabled": true,
+      "urls": [
+        "https://www.bleepingcomputer.com/feed/"
+      ]
+    },
+    {
+      "name": "The Record",
+      "type": "rss",
+      "category": "News",
+      "enabled": true,
+      "urls": [
+        "https://therecord.media/feed"
+      ]
+    },
+    {
+      "name": "SecurityWeek",
+      "type": "rss",
+      "category": "News",
+      "enabled": true,
+      "urls": [
+        "https://www.securityweek.com/feed/"
+      ]
+    },
+    {
+      "name": "Krebs on Security",
+      "type": "rss",
+      "category": "Research",
+      "enabled": true,
+      "urls": [
+        "https://krebsonsecurity.com/feed/"
+      ]
+    },
+    {
+      "name": "Dark Reading",
+      "type": "rss",
+      "category": "News",
+      "enabled": true,
+      "urls": [
+        "https://www.darkreading.com/rss.xml"
+      ]
+    },
+    {
+      "name": "The Hacker News",
+      "type": "rss",
+      "category": "News",
+      "enabled": true,
+      "urls": [
+        "https://feeds.feedburner.com/TheHackersNews"
+      ]
+    },
+    {
+      "name": "Microsoft Security",
+      "type": "rss",
+      "category": "Vendors",
+      "enabled": true,
+      "urls": [
+        "https://www.microsoft.com/en-us/security/blog/feed/"
+      ]
+    },
+    {
+      "name": "NCSC (UK)",
+      "type": "rss",
+      "category": "Advisories",
+      "enabled": true,
+      "urls": [
+        "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml"
+      ]
+    }
   ]
 }
