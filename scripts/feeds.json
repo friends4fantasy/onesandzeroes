@@ -5,7 +5,7 @@
   "maxAgeDays": 14,
   "own": [
     {
-      "title": "No, RSA-2048 wasn't broken. Here's what actually changed — and what to do this quarter.",
+      "title": "No, AES-256 wasn't broken — and neither was RSA-2048. Here's what actually changed.",
       "url": "/articles/rsa-2048-rumor.html",
       "category": "Analysis",
       "author": "[Author name]",
