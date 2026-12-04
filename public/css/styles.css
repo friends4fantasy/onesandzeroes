@@ -122,9 +122,9 @@ button, input, textarea, select { font: inherit; color: inherit; }
 
 /* ---------- Homepage: cover + latest ---------- */
 main { display: block; padding: 28px 0 72px; }
-.cover-row { display: flex; flex-wrap: wrap; gap: 28px; }
+.cover-row { display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start; }
 .cover {
-  flex: 999 1 640px; min-width: 0; min-height: 520px; padding: 36px;
+  flex: 999 1 640px; min-width: 0; height: 520px; overflow: hidden; padding: 36px;
   background: var(--ink); color: var(--paper);
   display: flex; flex-direction: column; justify-content: flex-end;
   background-size: cover; background-position: center; position: relative;
@@ -343,7 +343,7 @@ legend { font-size: 14px; font-weight: 600; margin-bottom: 8px; }
   .primary-nav a { display: block; padding: 12px 0; border-top: 1px solid var(--stone); font-size: 16px; }
   .header-actions .btn { display: none; }
   .news-strip a:not(:first-of-type):not(.more) { display: none; }
-  .cover { min-height: 460px; padding: 22px; }
+  .cover { height: 460px; padding: 22px; }
   .tab-desc { margin-left: 0; width: 100%; }
   .series { min-height: 0; padding: 24px; }
   .topic-name { flex-basis: 100%; }
