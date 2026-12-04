@@ -73,9 +73,8 @@
 <div class="latest" id="latest">
 <h2>Latest</h2>
 <div class="meta">Ours, plus the best from across the industry</div>
-<ul class="story-list" id="latest-list" data-limit="6">
+<ul class="story-list" id="latest-list" data-limit="8">
 <li><a href="articles/rsa-2048-rumor.html"><span class="title">No, AES-256 wasn't broken — and neither was RSA-2048. Here's what actually changed.</span><span class="meta">Analysis · 6 min read</span></a></li>
-<li><a href="articles/one-vpn-flaw.html"><span class="title">One VPN flaw. A month of intrusions. Five decisions that would have stopped it.</span><span class="meta">From the Field · 9 min read</span></a></li>
 <li><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"><span class="title">CISA Known Exploited Vulnerabilities catalog</span><span class="meta">via CISA</span></a></li>
 <li><a href="https://www.cisa.gov/news-events/cybersecurity-advisories"><span class="title">Latest cybersecurity advisories</span><span class="meta">via CISA</span></a></li>
 </ul>
@@ -88,31 +87,32 @@
 <div class="section-head">
 <h2 id="learn-h">Learn</h2>
 <div class="tabs" role="tablist" aria-label="Learn" data-desc="learn-desc">
-<button class="tab" type="button" role="tab" id="tab-field" aria-controls="panel-field" aria-selected="true" data-desc="Real incidents, broken down.">From the field</button>
-<button class="tab" type="button" role="tab" id="tab-bp" aria-controls="panel-bp" aria-selected="false" tabindex="-1" data-desc="Playbooks you can use this week.">Best practices</button>
-<button class="tab" type="button" role="tab" id="tab-101" aria-controls="panel-101" aria-selected="false" tabindex="-1" data-desc="The fundamentals, plainly.">Security 101</button>
+<button class="tab" type="button" role="tab" id="tab-field" aria-controls="panel-field" aria-selected="true" data-desc="Real incidents, from the official reports.">From the field</button>
+<button class="tab" type="button" role="tab" id="tab-bp" aria-controls="panel-bp" aria-selected="false" tabindex="-1" data-desc="Guidance from CISA, NIST and NSA.">Best practices</button>
+<button class="tab" type="button" role="tab" id="tab-101" aria-controls="panel-101" aria-selected="false" tabindex="-1" data-desc="The fundamentals, from the source.">Security 101</button>
 </div>
-<span class="tab-desc" id="learn-desc">Real incidents, broken down.</span>
+<span class="tab-desc" id="learn-desc">Real incidents, from the official reports.</span>
 </div>
 
 <div class="card-grid" role="tabpanel" id="panel-field" aria-labelledby="tab-field">
-<a class="card" href="articles/one-vpn-flaw.html"><div class="card-num">01</div><div class="card-title">One VPN flaw, a month of intrusions</div><div class="card-desc">Patch timing, privileged-account alerting and backup credentials.</div><div class="card-meta">9 min read</div></a>
-<a class="card" href="#"><div class="card-num">02</div><div class="card-title">A 9-day hospital outage, and why backups weren't the problem</div><div class="card-desc">What failed was the runbook, not the data.</div><div class="card-meta">Coming soon</div></a>
-<a class="card" href="#"><div class="card-num">03</div><div class="card-title">The config change that exposed a data lake for six months</div><div class="card-desc">How one infrastructure-as-code default slipped through review.</div><div class="card-meta">Coming soon</div></a>
-<a class="card" href="#"><div class="card-num">04</div><div class="card-title">How an MSP contained a supply-chain compromise</div><div class="card-desc">Hour-by-hour response, with what they'd change.</div><div class="card-meta">Coming soon</div></a>
+<a class="card" href="https://www.faa.gov/newsroom/nationwide-ground-stop-questions-and-answers" target="_blank" rel="noopener"><div class="card-num">01</div><div class="card-title">The FAA's nationwide ground stop: how a router change flooded air traffic control</div><div class="card-desc">A flood of connection attempts destabilized legacy equipment at 17 of 22 en route centers. The FAA says there's no sign of a cyberattack.</div><div class="card-meta">FAA · Nov 13, 2026</div></a>
+<a class="card" href="https://bleepingcomputer.com/news/microsoft/microsoft-says-months-old-bug-caused-global-microsoft-365-outage" target="_blank" rel="noopener"><div class="card-num">02</div><div class="card-title">Microsoft 365's global outage traced to a bug that sat dormant since July</div><div class="card-desc">A latent gateway defect, a Teams failover and reduced capacity combined to take down Outlook, Exchange Online and Teams.</div><div class="card-meta">BleepingComputer · Nov 12–13, 2026</div></a>
+<a class="card" href="https://pbs.org/newshour/nation/customers-at-major-banks-are-experiencing-issues-accessing-their-accounts" target="_blank" rel="noopener"><div class="card-num">03</div><div class="card-title">One bank's software bug, many banks' bad day</div><div class="card-desc">A bug in Chase's on-premise hardware slowed transactions that rippled to other banks and Zelle. Chase says it was not cyber-related.</div><div class="card-meta">PBS NewsHour / AP · Nov 16, 2026</div></a>
+<a class="card" href="https://status.cloud.google.com/incidents/Xs2XTHzAVC9YnafnPyzj" target="_blank" rel="noopener"><div class="card-num">04</div><div class="card-title">Google Cloud London: one cable fault, and generators that never started</div><div class="card-desc">A utility fault cut one power feed and a control-logic error kept backup generators off, taking down a zone for about six hours.</div><div class="card-meta">Google Cloud incident report · Oct 20, 2026</div></a>
 </div>
 <div class="card-grid" role="tabpanel" id="panel-bp" aria-labelledby="tab-bp" hidden>
-<a class="card" href="#"><div class="card-num">01</div><div class="card-title">Phishing-resistant MFA: a rollout checklist</div><div class="card-desc">Sequencing, exceptions and help-desk prep.</div><div class="card-meta">Coming soon</div></a>
-<a class="card" href="#"><div class="card-num">02</div><div class="card-title">The 3-2-1-1-0 backup rule, with examples</div><div class="card-desc">What each number means in practice.</div><div class="card-meta">Coming soon</div></a>
-<a class="card" href="#"><div class="card-num">03</div><div class="card-title">Patch SLAs your team can actually meet</div><div class="card-desc">Tie deadlines to exploitation, not just CVSS.</div><div class="card-meta">Coming soon</div></a>
-<a class="card" href="#"><div class="card-num">04</div><div class="card-title">Writing an IR plan people will read</div><div class="card-desc">Two pages, one owner per decision.</div><div class="card-meta">Coming soon</div></a>
+<a class="card" href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" target="_blank" rel="noopener"><div class="card-num">01</div><div class="card-title">NSA's immediate actions to push toward post-quantum</div><div class="card-desc">Inventory cryptographic dependencies, prioritize firmware signatures and roots of trust, and build in crypto agility.</div><div class="card-meta">NSA · Dec 2, 2026</div></a>
+<a class="card" href="https://www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf" target="_blank" rel="noopener"><div class="card-num">02</div><div class="card-title">Implementing phishing-resistant MFA</div><div class="card-desc">How attackers defeat MFA, which methods resist them, and why FIDO/WebAuthn should come first.</div><div class="card-meta">CISA fact sheet</div></a>
+<a class="card" href="https://www.cisa.gov/stopransomware/ransomware-guide" target="_blank" rel="noopener"><div class="card-num">03</div><div class="card-title">The #StopRansomware Guide</div><div class="card-desc">Prevention best practices plus a step-by-step checklist for responding to ransomware and data extortion.</div><div class="card-meta">CISA, FBI, NSA & MS-ISAC</div></a>
+<a class="card" href="https://csrc.nist.gov/pubs/sp/800/61/r3/final" target="_blank" rel="noopener"><div class="card-num">04</div><div class="card-title">Incident response, rebuilt around CSF 2.0</div><div class="card-desc">NIST SP 800-61 Rev. 3: how to prepare, detect, respond and recover as part of everyday risk management.</div><div class="card-meta">NIST · Apr 2025</div></a>
 </div>
 <div class="card-grid" role="tabpanel" id="panel-101" aria-labelledby="tab-101" hidden>
-<a class="card" href="#"><div class="card-num">01</div><div class="card-title">How a ransomware attack unfolds, hour by hour</div><div class="card-desc">From initial access to the ransom note.</div><div class="card-meta">Coming soon</div></a>
-<a class="card" href="#"><div class="card-num">02</div><div class="card-title">Zero trust, minus the buzzwords</div><div class="card-desc">What it actually changes day to day.</div><div class="card-meta">Coming soon</div></a>
-<a class="card" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"><div class="card-num">03</div><div class="card-title">What the KEV catalog is and why it matters</div><div class="card-desc">The list that should drive your patching.</div><div class="card-meta">Coming soon</div></a>
-<a class="card" href="#"><div class="card-num">04</div><div class="card-title">Reading a CVE entry without getting lost</div><div class="card-desc">Scores, vectors and what to ignore.</div><div class="card-meta">Coming soon</div></a>
+<a class="card" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener"><div class="card-num">01</div><div class="card-title">The Known Exploited Vulnerabilities catalog</div><div class="card-desc">CISA's list of flaws attackers are actually using — the list that should drive what you patch first.</div><div class="card-meta">CISA</div></a>
+<a class="card" href="https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards" target="_blank" rel="noopener"><div class="card-num">02</div><div class="card-title">Meet the post-quantum standards: ML-KEM, ML-DSA and SLH-DSA</div><div class="card-desc">NIST's first finalized post-quantum standards, FIPS 203, 204 and 205, and what each one is for.</div><div class="card-meta">NIST · Aug 2024</div></a>
+<a class="card" href="https://csrc.nist.gov/pubs/sp/800/207/final" target="_blank" rel="noopener"><div class="card-num">03</div><div class="card-title">Zero trust, from the source</div><div class="card-desc">NIST SP 800-207 defines zero trust: protect users, devices and resources instead of trusting the network perimeter.</div><div class="card-meta">NIST</div></a>
+<a class="card" href="https://www.first.org/cvss/" target="_blank" rel="noopener"><div class="card-num">04</div><div class="card-title">How CVSS scores work</div><div class="card-desc">What goes into a vulnerability's severity score under CVSS v4.0 — and what a 9.8 does and doesn't tell you.</div><div class="card-meta">FIRST</div></a>
 </div>
+<p class="meta" style="margin-top:14px">Links open the original source. Our own write-ups of each are on the way.</p>
 </section>
 
 <section class="section series-grid" id="series" aria-label="Series">
@@ -121,7 +121,7 @@
 <h3>Post-Mortems</h3>
 <p>Incidents taken apart by the people who lived them.</p>
 <div class="latest-label">LATEST</div>
-<div class="latest-title">One VPN flaw, a month of intrusions</div>
+<div class="latest-title">The FAA's nationwide ground stop</div>
 <a class="all" href="from-the-field.html">All episodes →</a>
 </div>
 <div class="series series-ink">
@@ -152,11 +152,12 @@
 </section>
 
 <section class="section" aria-labelledby="topics-h">
-<div class="section-head"><h2 id="topics-h">By topic</h2></div>
-<div class="topic-row"><a class="topic-name" href="#">Ransomware →</a><div class="topic-links"><a href="articles/one-vpn-flaw.html">One VPN flaw, a month of intrusions</a><a href="#">Negotiation trends this quarter</a><a href="#">Leak-site activity, explained</a></div></div>
-<div class="topic-row"><a class="topic-name" href="#">Vulnerabilities →</a><div class="topic-links"><a href="#">Edge devices remain the top way in</a><a href="#">This week's KEV additions, prioritized</a><a href="#">Reading a CVE entry</a></div></div>
-<div class="topic-row"><a class="topic-name" href="#">Cloud &amp; Data →</a><div class="topic-links"><a href="#">Multi-region isn't a checkbox</a><a href="#">Default admin MFA, explained</a><a href="#">Immutable storage, compared</a></div></div>
-<div class="topic-row"><a class="topic-name" href="#">AI Security →</a><div class="topic-links"><a href="#">Prompt injection reaches the incident report</a><a href="#">AI agents and the identity perimeter</a><a href="#">Model supply chain basics</a></div></div>
+<div class="section-head"><h2 id="topics-h">By topic</h2><span class="meta">Updated automatically from official status pages and trusted outlets</span></div>
+<div class="topic-row"><span class="topic-name">Cloud &amp; Outages</span><div class="topic-links" data-category="Cloud &amp; Outages"><a href="https://health.aws.amazon.com/health/status">AWS Health Dashboard →</a></div></div>
+<div class="topic-row"><span class="topic-name">Banking</span><div class="topic-links" data-category="Banking"><a href="https://www.bankingdive.com/">Banking Dive →</a></div></div>
+<div class="topic-row"><span class="topic-name">Aviation</span><div class="topic-links" data-category="Aviation"><a href="https://nasstatus.faa.gov/">FAA National Airspace System status →</a></div></div>
+<div class="topic-row"><span class="topic-name">Actively exploited</span><div class="topic-links" data-category="Exploited"><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV catalog →</a></div></div>
+<div class="topic-row"><span class="topic-name">Security news</span><div class="topic-links" data-category="News|Research|Advisories|Vendors"><a href="#latest">Latest →</a></div></div>
 </section>
 
 <section class="section split" id="events">
