@@ -1,15 +1,7 @@
 {
-  "updated": "2026-12-04T18:26:03.806Z",
-  "count": 61,
+  "updated": "2026-12-04T18:33:21.797Z",
+  "count": 60,
   "items": [
-    {
-      "title": "Ground stop at ATL — thunderstorms (until 1:45 pm EST)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA NAS Status",
-      "category": "Aviation",
-      "published": "2026-12-04T18:25:21.000Z",
-      "live": true
-    },
     {
       "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
       "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
