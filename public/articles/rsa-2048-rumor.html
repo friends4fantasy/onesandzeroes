@@ -85,7 +85,7 @@
 <h2 id="rumor">How the rumor spread</h2>
 <p>In late November, a post on X claimed that one of the frontier AI labs had cracked 2048-bit RSA — the key size behind a large share of TLS certificates, VPN gateways and signed software. On November 29 it reached a much bigger audience when Elon Musk replied that he had "heard this from a few people." He named no lab and offered no evidence.</p>
 <p>The claim had just enough real news nearby to sound plausible. In September, AI-assisted researchers set new public factoring records — the largest an 896-bit RSA number, factored by an Anthropic engineer working with Claude. Other researchers published faster attacks on already-deprecated 1024-bit keys. But 896 bits is a long way from 2,048. The people behind those records said their work doesn't meaningfully affect RSA-2048, and standard factoring estimates put a 2048-bit key at billions of times more work.</p>
-<p>Speculation also latched onto an expected cryptography paper from Anthropic. According to analyst firm KuppingerCole, what Anthropic published on November 30 was theoretical research on the mathematics underneath the new post-quantum standards, ML-KEM and ML-DSA — not an attack on RSA.</p>
+<p>Speculation also latched onto an expected cryptography paper from Anthropic. When it arrived on November 30, it wasn't about RSA at all. One of the papers describes a theoretical attack on lattice-based encryption — the family behind the new post-quantum standards. Independent researchers who reviewed it told NPR the attack is completely impractical, and Anthropic said it has no practical consequences for today's systems; NPR also reported that a relatively simple change to closely related lattice schemes could protect against it. It doesn't touch RSA. But it is a reminder that even the replacements are still being stress-tested — one more reason to build systems that can swap algorithms.</p>
 
 <p class="pull">The rumor was wrong. The warning that followed it is not.</p>
 
@@ -95,8 +95,9 @@
 <p>The second document is an NSA advisory telling owners, operators and vendors of National Security Systems to immediately accelerate their move to post-quantum cryptography. It cites the new disclosures and "harvest now, decrypt later" collection by adversaries, and lists concrete priorities: inventory cryptographic dependencies (including signatures and firmware validation), prioritize quantum-resistant firmware signatures and hardware roots of trust, write CNSA 2.0 requirements into purchases, plan replacements for fielded equipment, and make sure systems have the headroom to swap algorithms later.</p>
 <p>Two points matter for everyone else. The agencies did not say RSA-2048 — or any specific algorithm — is broken. And this is the first time official U.S. guidance has named advanced AI, not just a future quantum computer, as part of the threat to today's encryption. That shortens the comfortable "we have until the 2030s" timeline many teams were working with.</p>
 
-<h2 id="aes">And no, there's no "AES-2048"</h2>
-<p>Some reposts called this an "AES-2048" break. AES is a different kind of algorithm (symmetric, used to encrypt the data itself) and comes only in 128-, 192- and 256-bit keys. Nothing in this week's documents points at AES. The concern is public-key cryptography — RSA, elliptic curves and Diffie-Hellman — which protects how keys are exchanged and how software, firmware and identities are signed.</p>
+<h2 id="aes">What about AES-256?</h2>
+<p>Some reposts called this an "AES-2048" break, which doesn't exist: AES comes only in 128-, 192- and 256-bit keys. AES is a different kind of algorithm — symmetric, used to encrypt the data itself — and nothing in this week's government documents points at it.</p>
+<p>AES-256 has not been broken. The most recent AI-assisted AES research, published by Anthropic in July, improved an attack on a cut-down, 7-of-10-round version of AES-128. It is theoretical, would require an impractical amount of chosen data, and does not affect the full cipher at any key size. Even a large quantum computer would only roughly halve AES-256's effective strength, which still leaves an enormous margin. The practical advice: use AES-256 for data that must stay secret for a long time, and spend your effort on the public-key side — RSA, elliptic curves and Diffie-Hellman — which protects how keys are exchanged and how software, firmware and identities are signed.</p>
 
 <h2 id="decisions">Five decisions to make this quarter</h2>
 <ol class="decisions">
@@ -121,6 +122,8 @@
 <p style="margin:12px 0 4px"><strong>Reporting and analysis</strong></p>
 <ul>
 <li><a href="https://yourstory.com/ai-story/elon-musk-fuels-rumours-that-ai-has-cracked-rsa-encryption">YourStory — Elon Musk fuels rumours that AI has cracked RSA encryption</a></li>
+<li><a href="https://www.opb.org/article/2026/12/01/anthropic-finds-a-way-to-crack-lattice-based-encryption-in-theory/">NPR (via OPB) — Anthropic has found a theoretical way to crack advanced encryption</a></li>
+<li><a href="https://www.anthropic.com/research/discovering-cryptographic-weaknesses">Anthropic — Discovering cryptographic weaknesses with Claude (July 2026)</a></li>
 <li><a href="https://www.kuppingercole.com/blog/balaganski/did-ai-just-break-encryption">KuppingerCole — Did AI Just Break Encryption? No, but It Shortened the Warning Time</a></li>
 <li><a href="https://postquantum.com/security-pqc/rsa-896-factored-claude-gpus/">PostQuantum — RSA-896 factored</a> and <a href="https://postquantum.com/security-pqc/sa-260-factored-gpu-devin/">RSA-260 factored</a></li>
 <li><a href="https://www.executivegov.com/articles/nsa-post-quantum-cryptography-resources">Executive Gov — NSA to develop post-quantum cryptography resources for National Security Systems</a></li>
@@ -131,7 +134,7 @@
 <aside class="rail">
 <nav aria-label="In this story">
 <h2>In this story</h2>
-<ul><li><a href="#short">The short version</a></li><li><a href="#rumor">How the rumor spread</a></li><li><a href="#confirmed">What the government said</a></li><li><a href="#aes">No, there's no "AES-2048"</a></li><li><a href="#decisions">Five decisions</a></li><li><a href="#timeline">The deadlines to know</a></li></ul>
+<ul><li><a href="#short">The short version</a></li><li><a href="#rumor">How the rumor spread</a></li><li><a href="#confirmed">What the government said</a></li><li><a href="#aes">What about AES-256?</a></li><li><a href="#decisions">Five decisions</a></li><li><a href="#timeline">The deadlines to know</a></li></ul>
 </nav>
 <section>
 <h2>Related</h2>
