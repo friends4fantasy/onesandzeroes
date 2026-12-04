@@ -54,7 +54,7 @@
     {
       "name": "Krebs on Security",
       "type": "rss",
-      "category": "Research",
+      "category": "Independent",
       "enabled": true,
       "urls": [
         "https://krebsonsecurity.com/feed/"
@@ -79,22 +79,144 @@
       ]
     },
     {
-      "name": "Microsoft Security",
+      "name": "DoublePulsar (Kevin Beaumont)",
       "type": "rss",
-      "category": "Vendors",
+      "category": "Independent",
       "enabled": true,
       "urls": [
-        "https://www.microsoft.com/en-us/security/blog/feed/"
+        "https://doublepulsar.com/feed"
       ]
     },
     {
-      "name": "NCSC (UK)",
+      "name": "404 Media",
       "type": "rss",
-      "category": "Advisories",
+      "category": "Independent",
       "enabled": true,
       "urls": [
-        "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml"
-      ]
+        "https://www.404media.co/rss/"
+      ],
+      "max": 4,
+      "keywords": "hack|breach|cyber|security|surveil|spyware|ransom|leak|data|scam|exploit"
+    },
+    {
+      "name": "The Register",
+      "type": "rss",
+      "category": "Independent",
+      "enabled": true,
+      "urls": [
+        "https://www.theregister.com/security/headlines.atom"
+      ],
+      "max": 5
+    },
+    {
+      "name": "CyberScoop",
+      "type": "rss",
+      "category": "Independent",
+      "enabled": true,
+      "urls": [
+        "https://cyberscoop.com/feed/"
+      ],
+      "max": 4
+    },
+    {
+      "name": "Wired Security",
+      "type": "rss",
+      "category": "Independent",
+      "enabled": true,
+      "urls": [
+        "https://www.wired.com/feed/category/security/latest/rss"
+      ],
+      "max": 4
+    },
+    {
+      "name": "Ars Technica Security",
+      "type": "rss",
+      "category": "Independent",
+      "enabled": true,
+      "urls": [
+        "https://feeds.arstechnica.com/arstechnica/security"
+      ],
+      "max": 4
+    },
+    {
+      "name": "Schneier on Security",
+      "type": "rss",
+      "category": "Independent",
+      "enabled": true,
+      "urls": [
+        "https://www.schneier.com/feed/atom/"
+      ],
+      "max": 3
+    },
+    {
+      "name": "Troy Hunt",
+      "type": "rss",
+      "category": "Independent",
+      "enabled": true,
+      "urls": [
+        "https://www.troyhunt.com/rss/"
+      ],
+      "max": 3
+    },
+    {
+      "name": "SANS Internet Storm Center",
+      "type": "rss",
+      "category": "Threat intel",
+      "enabled": true,
+      "urls": [
+        "https://isc.sans.edu/rssfeed_full.xml"
+      ],
+      "max": 3
+    },
+    {
+      "name": "Cisco Talos",
+      "type": "rss",
+      "category": "Threat intel",
+      "enabled": true,
+      "urls": [
+        "https://blog.talosintelligence.com/rss/"
+      ],
+      "max": 3
+    },
+    {
+      "name": "Unit 42",
+      "type": "rss",
+      "category": "Threat intel",
+      "enabled": true,
+      "urls": [
+        "https://unit42.paloaltonetworks.com/feed/"
+      ],
+      "max": 3
+    },
+    {
+      "name": "Huntress",
+      "type": "rss",
+      "category": "Threat intel",
+      "enabled": true,
+      "urls": [
+        "https://www.huntress.com/blog/rss.xml"
+      ],
+      "max": 3
+    },
+    {
+      "name": "Sophos X-Ops",
+      "type": "rss",
+      "category": "Threat intel",
+      "enabled": true,
+      "urls": [
+        "https://news.sophos.com/en-us/category/threat-research/feed/"
+      ],
+      "max": 3
+    },
+    {
+      "name": "Google Threat Intelligence",
+      "type": "rss",
+      "category": "Threat intel",
+      "enabled": true,
+      "urls": [
+        "https://cloud.google.com/blog/topics/threat-intelligence/rss/"
+      ],
+      "max": 3
     },
     {
       "name": "AWS Health",
