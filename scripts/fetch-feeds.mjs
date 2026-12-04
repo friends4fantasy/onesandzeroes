@@ -64,9 +64,14 @@ export function parseNas(xml) {
     const a = grab(p, 'ARPT'), r = grab(p, 'Reason'), e = grab(p, 'End_Time');
     if (a) out.push({ title: `Ground stop at ${a}${r ? ' — ' + r : ''}${e ? ' (until ' + e + ')' : ''}`, url: 'https://nasstatus.faa.gov/', published: when, live: true });
   }
+  for (const d of xml.match(/<Ground_Delay>[\s\S]*?<\/Ground_Delay>/g) || []) {
+    const a = grab(d, 'ARPT'), r = grab(d, 'Reason'), avg = grab(d, 'Avg');
+    if (a) out.push({ title: `Ground delay at ${a}${r ? ' — ' + r : ''}${avg ? ' (avg ' + avg + ')' : ''}`, url: 'https://nasstatus.faa.gov/', published: when, live: true });
+  }
   for (const c of xml.match(/<Airport>[\s\S]*?<\/Airport>/g) || []) {
     const a = grab(c, 'ARPT'), r = grab(c, 'Reason');
-    if (a && /clos/i.test(r + ' closure')) out.push({ title: `Airport closure at ${a}${r ? ' — ' + r.slice(0, 80) : ''}`, url: 'https://nasstatus.faa.gov/', published: when, live: true });
+    // Skip routine NOTAM closures (raw "!SNA 12/004 ..." text) — they aren't news.
+    if (a && !r.trim().startsWith('!') && /clos/i.test(r + ' closure')) out.push({ title: `Airport closure at ${a}${r ? ' — ' + r.slice(0, 80) : ''}`, url: 'https://nasstatus.faa.gov/', published: when, live: true });
   }
   return out;
 }
@@ -107,13 +112,13 @@ export async function build(config, fetcher = pull, now = Date.now()) {
       .filter((it) => !kw || kw.test(it.title))
       .filter((it) => !it.published || Date.parse(it.published) <= now + 36e5)
       .slice(0, src.max || config.maxPerSource || 8)
-      .map((it) => ({ title: it.title.slice(0, 220), url: it.url, source: src.name, category: src.category, published: it.published, ...(it.ransomware ? { ransomware: true } : {}), ...(it.live ? { live: true } : {}) }));
+      .map((it) => ({ title: ((src.prefix && !it.title.startsWith(src.prefix)) ? src.prefix : '') + it.title.slice(0, 220), url: it.url, source: src.name, category: src.category, published: it.published, ...(it.ransomware ? { ransomware: true } : {}), ...(it.live ? { live: true } : {}) }));
     report.push(`✓ ${src.name}: ${items.length} items`);
     all.push(...items);
   });
   const seen = new Set();
   const items = all
-    .filter((it) => { const k = it.live ? it.title : it.url.replace(/[?#].*$/, ''); if (seen.has(k)) return false; seen.add(k); return true; })
+    .filter((it) => { const k = it.live ? it.title : it.url.replace(/[?#].*$/, ''); const t = it.source + '|' + it.title.toLowerCase(); if (seen.has(k) || seen.has(t)) return false; seen.add(k); seen.add(t); return true; })
     .sort((a, b) => (Date.parse(b.published) || 0) - (Date.parse(a.published) || 0))
     .slice(0, config.maxItems || 60);
   return { data: { updated: new Date(now).toISOString(), count: items.length, items }, report };

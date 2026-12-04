@@ -5,7 +5,7 @@
   "maxAgeDays": 14,
   "own": [
     {
-      "title": "No, AES-256 wasn't broken — and neither was RSA-2048. Here's what actually changed.",
+      "title": "No, AES-256 wasn't broken \u2014 and neither was RSA-2048. Here's what actually changed.",
       "url": "/articles/rsa-2048-rumor.html",
       "category": "Analysis",
       "author": "[Author name]",
@@ -114,7 +114,8 @@
       "enabled": true,
       "urls": [
         "https://status.aws.amazon.com/rss/all.rss"
-      ]
+      ],
+      "prefix": "AWS: "
     },
     {
       "name": "Azure Status",
@@ -124,7 +125,8 @@
       "enabled": true,
       "urls": [
         "https://azure.status.microsoft/en-us/status/feed/"
-      ]
+      ],
+      "prefix": "Azure: "
     },
     {
       "name": "Google Cloud Status",
@@ -134,7 +136,8 @@
       "enabled": true,
       "urls": [
         "https://status.cloud.google.com/en/feed.atom"
-      ]
+      ],
+      "prefix": "Google Cloud: "
     },
     {
       "name": "GitHub Status",
@@ -144,7 +147,8 @@
       "enabled": true,
       "urls": [
         "https://www.githubstatus.com/history.atom"
-      ]
+      ],
+      "prefix": "GitHub: "
     },
     {
       "name": "Banking Dive",
