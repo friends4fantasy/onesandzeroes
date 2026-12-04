@@ -58,7 +58,7 @@
 <div class="article-head">
 <div class="crumbs"><a href="../index.html#latest">News</a> <span class="meta">/ Encryption · Analysis</span></div>
 <h1>No, RSA-2048 wasn't broken. Here's what actually changed — and what to do this quarter.</h1>
-<p class="dek">A viral rumor said an AI lab had cracked the encryption behind most of the web. It hadn't. But the government statement that followed is the real story, and it changes your post-quantum timeline.</p>
+<p class="dek">A viral rumor said an AI lab had cracked the encryption behind most of the web. It hadn't. But the government statements that followed are the real story, and they change your post-quantum timeline.</p>
 <div class="article-byline">
 <span class="avatar" aria-hidden="true"></span>
 <div><strong>[Author name]</strong><br><span class="meta">ONES/ZEROES · <time datetime="2026-12-04">Dec 4, 2026</time> · 6 min read</span></div>
@@ -67,6 +67,7 @@
 <button class="icon-btn" type="button" data-copy-link aria-label="Copy link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg></button>
 </div>
 </div>
+<p class="meta" style="margin:16px 0 0;max-width:720px"><strong>Disclosure:</strong> This article was drafted with help from Claude, an AI model made by Anthropic, a company mentioned in this story. It was fact-checked against the government documents linked below and edited by [Author name].</p>
 </div>
 
 <div class="article-layout">
@@ -75,49 +76,54 @@
 <section class="short-version" id="short">
 <h2>The short version</h2>
 <dl>
-<dt>The rumor</dt><dd>An AI lab had quietly broken RSA-2048. No factored key, paper or demonstration has ever appeared.</dd>
-<dt>What's confirmed</dt><dd>On Dec. 2, NSA, CISA and the White House cyber office said AI companies privately disclosed discoveries affecting <em>some</em> cryptography in use — not an immediate, widespread threat — and urged a faster move to post-quantum cryptography.</dd>
-<dt>What to do</dt><dd>Inventory your crypto, retire weak keys now, and start your post-quantum migration plan this quarter.</dd>
+<dt>The rumor</dt><dd>An AI lab had quietly broken RSA-2048. No factored key, paper or demonstration has appeared.</dd>
+<dt>What's confirmed</dt><dd>On Dec. 2, NSA, CISA and the White House cyber office said AI companies disclosed discoveries that affect <em>some</em> cryptography in use. Their assessment: no immediate, widespread threat — but that could change, so move faster.</dd>
+<dt>What to do</dt><dd>Inventory your cryptography, retire weak keys, and put a post-quantum plan with dates on paper this quarter.</dd>
 </dl>
 </section>
 
 <h2 id="rumor">How the rumor spread</h2>
-<p>In late November, a post on X claimed that one of the frontier AI labs had cracked 2048-bit RSA — the key size behind a large share of TLS certificates, VPN gateways and signed software. On November 29 it got a much bigger audience when Elon Musk replied that he had "heard this from a few people." He named no lab and offered no evidence.</p>
-<p>The claim had just enough real news nearby to sound plausible. In September, researchers using AI tools set new public factoring records, topping out at an 896-bit RSA number. Researchers have also published faster attacks on the already-deprecated 1024-bit keys. But 896 bits is a long way from 2,048: the researchers behind those records said their work doesn't meaningfully affect RSA-2048, and the standard factoring math puts a 2048-bit key at billions of times more work.</p>
-<p>Speculation also latched onto an expected cryptography paper from Anthropic. What it published on November 30 was theoretical research on the mathematics under the new post-quantum standards (ML-KEM and ML-DSA) — not an attack on RSA.</p>
+<p>In late November, a post on X claimed that one of the frontier AI labs had cracked 2048-bit RSA — the key size behind a large share of TLS certificates, VPN gateways and signed software. On November 29 it reached a much bigger audience when Elon Musk replied that he had "heard this from a few people." He named no lab and offered no evidence.</p>
+<p>The claim had just enough real news nearby to sound plausible. In September, AI-assisted researchers set new public factoring records — the largest an 896-bit RSA number, factored by an Anthropic engineer working with Claude. Other researchers published faster attacks on already-deprecated 1024-bit keys. But 896 bits is a long way from 2,048. The people behind those records said their work doesn't meaningfully affect RSA-2048, and standard factoring estimates put a 2048-bit key at billions of times more work.</p>
+<p>Speculation also latched onto an expected cryptography paper from Anthropic. According to analyst firm KuppingerCole, what Anthropic published on November 30 was theoretical research on the mathematics underneath the new post-quantum standards, ML-KEM and ML-DSA — not an attack on RSA.</p>
 
 <p class="pull">The rumor was wrong. The warning that followed it is not.</p>
 
 <h2 id="confirmed">What the government actually said</h2>
-<p>On December 2, NSA, CISA and the Office of the National Cyber Director issued a joint statement: U.S. frontier AI companies had privately disclosed discoveries that affect the security of some cryptography currently in use. After assessing them with those companies, the agencies concluded the advances do not pose an immediate and widespread threat — but they asked organizations to stop delaying their upgrades.</p>
-<p>NSA paired that with an advisory telling National Security System operators to immediately accelerate their move to post-quantum cryptography. Its inventory guidance is telling: it asks operators to find DSA, elliptic curves other than P-384 and P-521, EdDSA and deprecated Diffie-Hellman groups. Several major technology companies issued a joint statement backing the guidance and the NIST post-quantum standards.</p>
-<p>Two points matter for everyone else. First, the agencies did not say RSA-2048 is broken. Second, this is the first time official guidance has named advanced AI — not just a future quantum computer — as part of the threat to today's encryption. That shortens the comfortable "we have until the 2030s" timeline many teams were working with.</p>
+<p>On December 2, NSA published two documents. The first, a joint statement from the Office of the National Cyber Director, NSA and CISA, says frontier models from U.S. companies have solved some complex, previously unsolved math problems, and that those companies — the statement calls them "SI companies," for super intelligence — have disclosed discoveries affecting the security of some cryptography currently in use.</p>
+<p>After consulting with those companies, the agencies concluded the advances do not present an immediate and widespread threat to that cryptography. They added a caveat that matters: the technology is moving fast, so that picture could change. The statement names no algorithms, no companies and no deadlines. It asks industry and government to upgrade quickly and to prepare for these capabilities being used by criminals and adversaries.</p>
+<p>The second document is an NSA advisory telling owners, operators and vendors of National Security Systems to immediately accelerate their move to post-quantum cryptography. It cites the new disclosures and "harvest now, decrypt later" collection by adversaries, and lists concrete priorities: inventory cryptographic dependencies (including signatures and firmware validation), prioritize quantum-resistant firmware signatures and hardware roots of trust, write CNSA 2.0 requirements into purchases, plan replacements for fielded equipment, and make sure systems have the headroom to swap algorithms later.</p>
+<p>Two points matter for everyone else. The agencies did not say RSA-2048 — or any specific algorithm — is broken. And this is the first time official U.S. guidance has named advanced AI, not just a future quantum computer, as part of the threat to today's encryption. That shortens the comfortable "we have until the 2030s" timeline many teams were working with.</p>
 
 <h2 id="aes">And no, there's no "AES-2048"</h2>
-<p>Some reposts called this an "AES-2048" break. AES is a different kind of algorithm (symmetric, used to encrypt the data itself) and comes only in 128-, 192- and 256-bit keys. Nothing in this week's news suggests AES-256 is at risk. The concern is public-key cryptography — RSA, elliptic curves and Diffie-Hellman — which protects how keys are exchanged and how software and identities are signed.</p>
+<p>Some reposts called this an "AES-2048" break. AES is a different kind of algorithm (symmetric, used to encrypt the data itself) and comes only in 128-, 192- and 256-bit keys. Nothing in this week's documents points at AES. The concern is public-key cryptography — RSA, elliptic curves and Diffie-Hellman — which protects how keys are exchanged and how software, firmware and identities are signed.</p>
 
 <h2 id="decisions">Five decisions to make this quarter</h2>
 <ol class="decisions">
-<li><span><strong>Build a crypto inventory.</strong> List where RSA, ECC and Diffie-Hellman live: TLS certificates, VPNs, SSH, code signing, identity providers, backup and storage encryption, and vendor appliances.</span></li>
+<li><span><strong>Build a crypto inventory.</strong> List where public-key cryptography lives: TLS certificates, VPNs, SSH, code and firmware signing, identity providers, backup and storage encryption, and vendor appliances. This is NSA's first step, too.</span></li>
 <li><span><strong>Retire weak keys now.</strong> Anything still on RSA-1024 or deprecated Diffie-Hellman groups should go first — that's where the published research is moving fastest.</span></li>
 <li><span><strong>Turn on hybrid post-quantum key exchange where it exists.</strong> Many browsers, CDNs and TLS libraries already support ML-KEM alongside classical key exchange; enable it on what you control.</span></li>
-<li><span><strong>Prioritize long-lived secrets.</strong> Data that must stay confidential for years — including backups and archives — is the first target for "harvest now, decrypt later."</span></li>
+<li><span><strong>Prioritize long-lived secrets and hard-to-update hardware.</strong> Data that must stay confidential for years — including backups and archives — is the target of "harvest now, decrypt later." Devices whose firmware signing can't be updated in the field need a replacement plan.</span></li>
 <li><span><strong>Make crypto agility a buying requirement.</strong> Ask every vendor for its post-quantum roadmap and how quickly it can swap algorithms without a forklift upgrade.</span></li>
 </ol>
 
 <h2 id="timeline">The deadlines to know</h2>
-<p>For U.S. national security systems, NSA's CNSA 2.0 acquisition requirements take effect on January 1, 2027. More broadly, prioritized federal systems are expected to move to quantum-resistant key establishment by the end of 2030 and digital signatures by the end of 2031. If you sell to government, those dates are now your dates too.</p>
+<p>Executive Order 14412, signed in June, requires federal agencies to move high value assets and high impact systems to post-quantum key establishment by December 31, 2030, and to post-quantum digital signatures by December 31, 2031. National Security Systems are handled separately under NSA's CNSA 2.0 suite; trade press reports that new commercial NSS purchases must support quantum-resistant algorithms starting in 2027. If you sell to government, those dates are now your dates too.</p>
 
 <section class="sources">
 <h2>Sources</h2>
+<p style="margin:8px 0 4px"><strong>Primary documents</strong></p>
 <ul>
-<li><a href="https://www.secureworld.io/industry-news/post-quantum-cryptography-nsa-ai-warning">SecureWorld — Post-Quantum Cryptography: Decoding the NSA's AI Warning</a></li>
-<li><a href="https://www.sophos.com/en-us/blog/ai-and-cryptography-what-we-know-what-to-do">Sophos — AI and cryptography: what we know, what we don't, and what to do next</a></li>
+<li><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/">ONCD, NSA and CISA — Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities (Dec. 2, 2026)</a></li>
+<li><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">NSA — Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems (Dec. 2, 2026)</a></li>
+<li><a href="https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/">The White House — Executive Order 14412, Securing the Nation Against Advanced Cryptographic Attacks (June 22, 2026)</a></li>
+</ul>
+<p style="margin:12px 0 4px"><strong>Reporting and analysis</strong></p>
+<ul>
+<li><a href="https://yourstory.com/ai-story/elon-musk-fuels-rumours-that-ai-has-cracked-rsa-encryption">YourStory — Elon Musk fuels rumours that AI has cracked RSA encryption</a></li>
 <li><a href="https://www.kuppingercole.com/blog/balaganski/did-ai-just-break-encryption">KuppingerCole — Did AI Just Break Encryption? No, but It Shortened the Warning Time</a></li>
-<li><a href="https://socradar.io/blog/rsa-2048-break-rumor-ai-cryptanalysis/">SOCRadar — RSA-2048 Is Not Broken: What's Behind the AI Lab Rumor</a></li>
 <li><a href="https://postquantum.com/security-pqc/rsa-896-factored-claude-gpus/">PostQuantum — RSA-896 factored</a> and <a href="https://postquantum.com/security-pqc/sa-260-factored-gpu-devin/">RSA-260 factored</a></li>
-<li><a href="https://casrai.org/news/nsa-cisa-oncd-post-quantum-cryptography-cnsa-2-guidance-2026">CASRAI — NSA, CISA and ONCD push CNSA 2.0 PQC transition</a></li>
-<li><a href="https://www.cyberdelegate.com/the-changing-challenges-of-modern-cryptography/">Cyber Delegate — The changing challenges of modern cryptography</a></li>
+<li><a href="https://www.executivegov.com/articles/nsa-post-quantum-cryptography-resources">Executive Gov — NSA to develop post-quantum cryptography resources for National Security Systems</a></li>
 </ul>
 </section>
 </article>
