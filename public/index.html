@@ -15,8 +15,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="./css/styles.css">
-<script src="./js/main.js" defer></script>
+<link rel="stylesheet" href="./css/styles.css?v=2">
+<script src="./js/main.js?v=2" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -73,13 +73,17 @@
 <div class="latest" id="latest">
 <h2>Latest</h2>
 <div class="meta">Ours, plus the best from across the industry</div>
-<ul class="story-list" id="latest-list" data-limit="5">
+<ul class="story-list" id="latest-list" data-limit="15" data-page-size="5">
 <li><a href="articles/rsa-2048-rumor.html"><span class="title">No, AES-256 wasn't broken — and neither was RSA-2048. Here's what actually changed.</span><span class="meta">Analysis · 6 min read</span></a></li>
 <li><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"><span class="title">CISA Known Exploited Vulnerabilities catalog</span><span class="meta">via CISA</span></a></li>
 <li><a href="https://www.cisa.gov/news-events/cybersecurity-advisories"><span class="title">Latest cybersecurity advisories</span><span class="meta">via CISA</span></a></li>
 </ul>
 <div class="feed-status" id="feed-status"></div>
-<a class="btn btn-outline" style="margin-top:14px" href="#latest">More news</a>
+<div class="pager" id="latest-pager" hidden>
+<button class="icon-btn" type="button" id="latest-prev" aria-label="Previous stories"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+<span class="pager-count" id="latest-count" aria-live="polite">1 / 3</span>
+<button class="icon-btn" type="button" id="latest-next" aria-label="Next stories"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
 </div>
 </section>
 
