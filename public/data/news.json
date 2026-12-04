@@ -1,7 +1,74 @@
 {
-  "updated": "2026-12-04T15:49:52.478Z",
-  "count": 58,
+  "updated": "2026-12-04T18:21:45.259Z",
+  "count": 64,
   "items": [
+    {
+      "title": "Ground stop at ATL — thunderstorms (until 1:45 pm EST)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA NAS Status",
+      "category": "Aviation",
+      "published": "2026-12-04T18:20:57.000Z",
+      "live": true
+    },
+    {
+      "title": "Airport closure at SNA — !SNA 12/004 SNA AD AP CLSD DLY 0730-1415 2612030730-2612051415",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA NAS Status",
+      "category": "Aviation",
+      "published": "2026-12-04T18:20:57.000Z",
+      "live": true
+    },
+    {
+      "title": "Airport closure at LAX — !LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANT",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA NAS Status",
+      "category": "Aviation",
+      "published": "2026-12-04T18:20:57.000Z",
+      "live": true
+    },
+    {
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-04T18:09:49.000Z"
+    },
+    {
+      "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
+      "url": "https://therecord.media/artificial-intelligence-doj-regulation",
+      "source": "The Record",
+      "category": "News",
+      "published": "2026-12-04T17:30:00.000Z"
+    },
+    {
+      "title": "DoorDash says AI tools used to steal user data",
+      "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
+      "source": "The Record",
+      "category": "News",
+      "published": "2026-12-04T16:47:00.000Z"
+    },
+    {
+      "title": "No, AES-256 wasn't broken — and neither was RSA-2048. Here's what actually changed.",
+      "url": "/articles/rsa-2048-rumor.html",
+      "category": "Analysis",
+      "author": "[Author name]",
+      "published": "2026-12-04T16:30:00Z",
+      "source": "onesandzeroes"
+    },
+    {
+      "title": "November's Outages Are a Resilience Wake-up Call",
+      "url": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
+      "source": "Dark Reading",
+      "category": "News",
+      "published": "2026-12-04T16:25:19.000Z"
+    },
+    {
+      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+      "source": "The Hacker News",
+      "category": "News",
+      "published": "2026-12-04T16:16:11.000Z"
+    },
     {
       "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
       "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
@@ -38,6 +105,13 @@
       "published": "2026-12-04T14:15:23.000Z"
     },
     {
+      "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+      "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+      "source": "Dark Reading",
+      "category": "News",
+      "published": "2026-12-04T14:14:58.000Z"
+    },
+    {
       "title": "Polish public health institute restricts IT access after cyber incident",
       "url": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
       "source": "The Record",
@@ -59,26 +133,11 @@
       "published": "2026-12-04T13:18:36.000Z"
     },
     {
-      "title": "Chinese-speaking hackers spied on dozens of organizations in Russia and Belarus",
-      "url": "https://therecord.media/china-hackers-russia-belarus",
-      "source": "The Record",
-      "category": "News",
-      "published": "2026-12-04T13:15:00.000Z"
-    },
-    {
       "title": "OpenEMR healthcare software bugs exploited for credential theft",
       "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
       "source": "BleepingComputer",
       "category": "News",
       "published": "2026-12-04T13:05:24.000Z"
-    },
-    {
-      "title": "One VPN flaw. A month of intrusions. Five decisions that would have stopped it.",
-      "url": "/articles/one-vpn-flaw.html",
-      "category": "From the Field",
-      "author": "[Author name]",
-      "published": "2026-12-04T13:00:00Z",
-      "source": "onesandzeroes"
     },
     {
       "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
@@ -200,11 +259,11 @@
       "published": "2026-12-04T04:19:14.000Z"
     },
     {
-      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-      "source": "BleepingComputer",
-      "category": "News",
-      "published": "2026-12-04T01:08:48.000Z"
+      "title": "Incident with Actions",
+      "url": "https://www.githubstatus.com/incidents/v78mpshn6902",
+      "source": "GitHub Status",
+      "category": "Cloud & Outages",
+      "published": "2026-12-04T02:30:11.000Z"
     },
     {
       "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
@@ -242,18 +301,11 @@
       "published": "2026-12-03T20:50:06.000Z"
     },
     {
-      "title": "European Commission: Meta likely broke the law by allowing scam ads",
-      "url": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
-      "source": "The Record",
-      "category": "News",
-      "published": "2026-12-03T20:18:00.000Z"
-    },
-    {
-      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-      "source": "The Hacker News",
-      "category": "News",
-      "published": "2026-12-03T18:23:43.000Z"
+      "title": "Warren wants OCC, FDIC, Fed to answer for Indiana bank failure",
+      "url": "https://www.bankingdive.com/news/warren-questions-occ-fed-fdic-bank-failure-united-fidelity-treasury-oig/876303/",
+      "source": "Banking Dive",
+      "category": "Banking",
+      "published": "2026-12-03T17:17:13.000Z"
     },
     {
       "title": "What’s new in Microsoft Security: December 2026",
@@ -277,11 +329,11 @@
       "published": "2026-12-03T12:00:00.000Z"
     },
     {
-      "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
-      "source": "Dark Reading",
-      "category": "News",
-      "published": "2026-12-03T09:00:00.000Z"
+      "title": "Disruption with some GitHub services",
+      "url": "https://www.githubstatus.com/incidents/1hp0szvgfvx1",
+      "source": "GitHub Status",
+      "category": "Cloud & Outages",
+      "published": "2026-12-03T11:57:58.000Z"
     },
     {
       "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
@@ -291,11 +343,11 @@
       "published": "2026-12-03T02:34:26.000Z"
     },
     {
-      "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
-      "url": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
-      "source": "Dark Reading",
-      "category": "News",
-      "published": "2026-12-02T21:57:23.000Z"
+      "title": "Disruption with some GitHub services",
+      "url": "https://www.githubstatus.com/incidents/fz3np48rbd0h",
+      "source": "GitHub Status",
+      "category": "Cloud & Outages",
+      "published": "2026-12-02T23:06:36.000Z"
     },
     {
       "title": "Lawmakers Probe Data Security at ID Verification Firms",
@@ -401,13 +453,6 @@
       "source": "Krebs on Security",
       "category": "Research",
       "published": "2026-11-21T00:36:39.000Z"
-    },
-    {
-      "title": "Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/20/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/",
-      "source": "Microsoft Security",
-      "category": "Vendors",
-      "published": "2026-11-20T17:00:00.000Z"
     }
   ]
 }
