@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-05T12:25:21.849Z",
+  "updated": "2026-12-05T12:54:55.963Z",
   "count": 80,
   "items": [
+    {
+      "title": "Chrome is pulling trust from P-256 certificate authorities. Google hasn't said why.",
+      "url": "/articles/chrome-p256-distrust.html",
+      "category": "Analysis",
+      "author": "[Author name]",
+      "published": "2026-12-05T12:15:00Z",
+      "source": "onesandzeroes"
+    },
+    {
+      "title": "ConnectWise says no confirmed customer compromise. Researchers counted 300+ successful logins.",
+      "url": "/articles/connectwise-cloud-backup.html",
+      "category": "Analysis",
+      "author": "[Author name]",
+      "published": "2026-12-05T12:10:00Z",
+      "source": "onesandzeroes"
+    },
     {
       "title": "Node.js: one bug exploited within a week, another that can leak your private keys.",
       "url": "/articles/node-two-releases.html",
@@ -195,7 +211,7 @@
       "published": "2026-12-04T16:16:11.000Z"
     },
     {
-      "title": "DoorDash uncovered cyberattack in November that employed automated AI tools",
+      "title": "DoorDash uncovered cyberattack that employed automated AI tools",
       "url": "https://www.cybersecuritydive.com/news/doordash-november-cyberattack-automated-ai-tools/876429/",
       "source": "Cybersecurity Dive",
       "category": "News",
@@ -550,20 +566,6 @@
       "source": "GitHub Status",
       "category": "Cloud & Outages",
       "published": "2026-12-03T11:57:58.000Z"
-    },
-    {
-      "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
-      "url": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
-      "source": "Cisco Talos",
-      "category": "Threat intel",
-      "published": "2026-12-03T11:00:00.000Z"
-    },
-    {
-      "title": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia",
-      "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
-      "source": "Securelist",
-      "category": "Threat intel",
-      "published": "2026-12-03T07:00:00.000Z"
     }
   ]
 }
