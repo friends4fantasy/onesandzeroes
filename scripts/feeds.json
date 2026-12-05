@@ -26,6 +26,22 @@
       "author": "[Author name]",
       "published": "2026-12-05T12:05:00Z",
       "source": "onesandzeroes"
+    },
+    {
+      "title": "ConnectWise says no confirmed customer compromise. Researchers counted 300+ successful logins.",
+      "url": "/articles/connectwise-cloud-backup.html",
+      "category": "Analysis",
+      "author": "[Author name]",
+      "published": "2026-12-05T12:10:00Z",
+      "source": "onesandzeroes"
+    },
+    {
+      "title": "Chrome is pulling trust from P-256 certificate authorities. Google hasn't said why.",
+      "url": "/articles/chrome-p256-distrust.html",
+      "category": "Analysis",
+      "author": "[Author name]",
+      "published": "2026-12-05T12:15:00Z",
+      "source": "onesandzeroes"
     }
   ],
   "sources": [
