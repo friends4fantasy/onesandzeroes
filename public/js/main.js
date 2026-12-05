@@ -56,6 +56,35 @@
     });
   });
 
+  /* ---------- Cover carousel ---------- */
+  document.querySelectorAll('.cover-carousel').forEach(function (box) {
+    var slides = Array.prototype.slice.call(box.querySelectorAll('.cover-slide'));
+    var dots = Array.prototype.slice.call(box.querySelectorAll('.cover-dot'));
+    if (slides.length < 2) return;
+    var cur = 0;
+    function show(n) {
+      cur = (n + slides.length) % slides.length;
+      slides.forEach(function (s, i) {
+        var on = i === cur;
+        s.classList.toggle('is-active', on);
+        if (on) { s.removeAttribute('aria-hidden'); s.removeAttribute('inert'); }
+        else { s.setAttribute('aria-hidden', 'true'); s.setAttribute('inert', ''); }
+      });
+      dots.forEach(function (d, i) {
+        d.classList.toggle('is-active', i === cur);
+        if (i === cur) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current');
+      });
+    }
+    box.querySelector('[data-cover-prev]').addEventListener('click', function () { show(cur - 1); });
+    box.querySelector('[data-cover-next]').addEventListener('click', function () { show(cur + 1); });
+    dots.forEach(function (d) { d.addEventListener('click', function () { show(parseInt(d.getAttribute('data-cover-go'), 10)); }); });
+    box.addEventListener('keydown', function (e) {
+      if (e.target.closest('a')) return;
+      if (e.key === 'ArrowRight') { e.preventDefault(); show(cur + 1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); show(cur - 1); }
+    });
+  });
+
   /* ---------- Topic filters (section pages) ---------- */
   var filterBar = document.querySelector('.filter-bar');
   if (filterBar) {
