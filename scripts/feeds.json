@@ -209,6 +209,17 @@
       "max": 3
     },
     {
+      "name": "RSA Security",
+      "type": "rss",
+      "category": "Vendors",
+      "enabled": true,
+      "max": 4,
+      "keywords": "RSA|SecurID",
+      "urls": [
+        "https://news.google.com/rss/search?q=%22RSA+Security%22+OR+SecurID&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
       "name": "AWS Health",
       "type": "rss",
       "category": "Cloud & Outages",
