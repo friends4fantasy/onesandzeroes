@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-05T12:09:58.185Z",
+  "updated": "2026-12-05T12:25:21.849Z",
   "count": 80,
   "items": [
+    {
+      "title": "Node.js: one bug exploited within a week, another that can leak your private keys.",
+      "url": "/articles/node-two-releases.html",
+      "category": "Analysis",
+      "author": "[Author name]",
+      "published": "2026-12-05T12:05:00Z",
+      "source": "onesandzeroes"
+    },
+    {
+      "title": "PHP's emergency fix opened a new hole. Here's what matters in the 18-flaw aftershock.",
+      "url": "/articles/php-aftershock.html",
+      "category": "Analysis",
+      "author": "[Author name]",
+      "published": "2026-12-05T12:00:00Z",
+      "source": "onesandzeroes"
+    },
     {
       "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
       "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
@@ -548,20 +564,6 @@
       "source": "Securelist",
       "category": "Threat intel",
       "published": "2026-12-03T07:00:00.000Z"
-    },
-    {
-      "title": "Perspectives on the Cryptographic Threat Horizon",
-      "url": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/",
-      "source": "Unit 42",
-      "category": "Threat intel",
-      "published": "2026-12-02T23:00:38.000Z"
-    },
-    {
-      "title": "The US Government Waged a ‘Campaign of Terror’ in Minnesota",
-      "url": "https://www.wired.com/story/the-us-government-waged-a-campaign-of-terror-in-minnesota/",
-      "source": "Wired Security",
-      "category": "Independent",
-      "published": "2026-12-02T21:48:35.000Z"
     }
   ]
 }
