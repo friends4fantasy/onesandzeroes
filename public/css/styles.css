@@ -140,6 +140,18 @@ main { display: block; padding: 28px 0 72px; }
 }
 .cover p { margin: 0 0 14px; font-size: 17px; line-height: 1.55; color: var(--stone); max-width: 620px; }
 .cover .meta { color: #A39C8F; }
+.cover h1 a:hover { text-decoration: underline; text-decoration-color: var(--signal-light); text-underline-offset: 6px; }
+.cover-slides { display: grid; }
+.cover-slide { grid-area: 1 / 1; display: flex; flex-direction: column; justify-content: flex-end; visibility: hidden; opacity: 0; transition: opacity .35s ease, visibility .35s; }
+.cover-slide.is-active { visibility: visible; opacity: 1; }
+.cover-carousel .cover-slide p { margin-bottom: 12px; }
+.cover-controls { display: flex; align-items: center; gap: 14px; margin-top: 18px; padding-top: 16px; border-top: 1px solid #3A3833; }
+.cover-btn { width: 40px; height: 40px; display: inline-flex; align-items: center; justify-content: center; background: transparent; color: var(--paper); border: 2px solid #6B655B; cursor: pointer; }
+.cover-btn:hover { border-color: var(--signal-light); color: var(--signal-light); }
+.cover-btn:focus-visible, .cover-dot:focus-visible { outline: 3px solid var(--signal-light); outline-offset: 2px; }
+.cover-dots { display: flex; gap: 8px; }
+.cover-dot { width: 28px; height: 6px; padding: 0; border: 0; background: #4E493F; cursor: pointer; }
+.cover-dot.is-active { background: var(--signal-light); }
 
 .latest { flex: 1 1 340px; min-width: 0; }
 .latest h2 { margin: 0; font-family: var(--font-display); font-size: 22px; font-weight: 800; }
