@@ -79,6 +79,26 @@
       ]
     },
     {
+      "name": "Cybersecurity Dive",
+      "type": "rss",
+      "category": "News",
+      "enabled": true,
+      "max": 5,
+      "urls": [
+        "https://www.cybersecuritydive.com/feeds/news/"
+      ]
+    },
+    {
+      "name": "Security Affairs",
+      "type": "rss",
+      "category": "News",
+      "enabled": true,
+      "max": 5,
+      "urls": [
+        "https://securityaffairs.com/feed"
+      ]
+    },
+    {
       "name": "DoublePulsar (Kevin Beaumont)",
       "type": "rss",
       "category": "Independent",
@@ -209,14 +229,13 @@
       "max": 3
     },
     {
-      "name": "RSA Security",
+      "name": "Securelist",
       "type": "rss",
-      "category": "Vendors",
+      "category": "Threat intel",
       "enabled": true,
-      "max": 4,
-      "keywords": "RSA|SecurID",
+      "max": 3,
       "urls": [
-        "https://news.google.com/rss/search?q=%22RSA+Security%22+OR+SecurID&hl=en-US&gl=US&ceid=US:en"
+        "https://securelist.com/feed/"
       ]
     },
     {
