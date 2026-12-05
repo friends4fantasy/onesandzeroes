@@ -1,7 +1,28 @@
 {
-  "updated": "2026-12-04T21:15:38.004Z",
+  "updated": "2026-12-05T00:43:28.899Z",
   "count": 80,
   "items": [
+    {
+      "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
+      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
+      "source": "Schneier on Security",
+      "category": "Independent",
+      "published": "2026-12-04T22:03:12.000Z"
+    },
+    {
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "source": "BleepingComputer",
+      "category": "News",
+      "published": "2026-12-04T21:56:42.000Z"
+    },
+    {
+      "title": "Attackers batter open source medical record system a day after bugs disclosed",
+      "url": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810",
+      "source": "The Register",
+      "category": "Independent",
+      "published": "2026-12-04T21:50:23.000Z"
+    },
     {
       "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
       "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
@@ -235,13 +256,6 @@
       "published": "2026-12-04T11:50:11.000Z"
     },
     {
-      "title": "Project Gutenberg stuck offline after vandal turns book pages into smut link farm",
-      "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
-      "source": "The Register",
-      "category": "Independent",
-      "published": "2026-12-04T11:44:00.000Z"
-    },
-    {
       "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
       "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
       "source": "The Hacker News",
@@ -303,13 +317,6 @@
       "source": "SecurityWeek",
       "category": "News",
       "published": "2026-12-04T08:54:17.000Z"
-    },
-    {
-      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-      "source": "BleepingComputer",
-      "category": "News",
-      "published": "2026-12-04T08:38:40.000Z"
     },
     {
       "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
@@ -443,13 +450,6 @@
       "source": "Schneier on Security",
       "category": "Independent",
       "published": "2026-12-03T12:25:37.000Z"
-    },
-    {
-      "title": "UK Forced to Admit it Served Apple with a Secret Decryption Order",
-      "url": "https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html",
-      "source": "Schneier on Security",
-      "category": "Independent",
-      "published": "2026-12-03T12:07:51.000Z"
     },
     {
       "title": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
