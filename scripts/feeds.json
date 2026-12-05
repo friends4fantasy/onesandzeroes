@@ -10,6 +10,22 @@
       "category": "Analysis",
       "author": "[Author name]",
       "published": "2026-12-04T16:30:00Z"
+    },
+    {
+      "title": "PHP's emergency fix opened a new hole. Here's what matters in the 18-flaw aftershock.",
+      "url": "/articles/php-aftershock.html",
+      "category": "Analysis",
+      "author": "[Author name]",
+      "published": "2026-12-05T12:00:00Z",
+      "source": "onesandzeroes"
+    },
+    {
+      "title": "Node.js: one bug exploited within a week, another that can leak your private keys.",
+      "url": "/articles/node-two-releases.html",
+      "category": "Analysis",
+      "author": "[Author name]",
+      "published": "2026-12-05T12:05:00Z",
+      "source": "onesandzeroes"
     }
   ],
   "sources": [
