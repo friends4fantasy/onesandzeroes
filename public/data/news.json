@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-05T12:54:55.963Z",
+  "updated": "2026-12-05T13:22:13.974Z",
   "count": 80,
   "items": [
+    {
+      "title": "Every backup vendor has a Mythos pitch. Here's what has actually shipped.",
+      "url": "/articles/mythos-resilience-vendors.html",
+      "category": "Analysis",
+      "author": "[Author name]",
+      "published": "2026-12-05T13:30:00Z",
+      "source": "onesandzeroes"
+    },
+    {
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "source": "Wired Security",
+      "category": "Independent",
+      "published": "2026-12-05T13:00:00.000Z"
+    },
+    {
+      "title": "Hackers exploit critical JetBrains TeamCity flaw one day after disclosure",
+      "url": "https://securityaffairs.com/204721/hacking/hackers-exploit-critical-jetbrains-teamcity-flaw-one-day-after-disclosure.html",
+      "source": "Security Affairs",
+      "category": "News",
+      "published": "2026-12-05T12:50:15.000Z"
+    },
     {
       "title": "Chrome is pulling trust from P-256 certificate authorities. Google hasn't said why.",
       "url": "/articles/chrome-p256-distrust.html",
@@ -211,7 +233,7 @@
       "published": "2026-12-04T16:16:11.000Z"
     },
     {
-      "title": "DoorDash uncovered cyberattack that employed automated AI tools",
+      "title": "DoorDash uncovered cyberattack in November that employed automated AI tools",
       "url": "https://www.cybersecuritydive.com/news/doordash-november-cyberattack-automated-ai-tools/876429/",
       "source": "Cybersecurity Dive",
       "category": "News",
@@ -386,13 +408,6 @@
       "published": "2026-12-04T11:34:01.000Z"
     },
     {
-      "title": "Zimbra Flaws Let Attackers Hijack Mailboxes and Bypass Password Resets",
-      "url": "https://securityaffairs.com/204630/hacking/zimbra-flaws-let-attackers-hijack-mailboxes-and-bypass-password-resets.html",
-      "source": "Security Affairs",
-      "category": "News",
-      "published": "2026-12-04T11:31:43.000Z"
-    },
-    {
       "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
       "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
       "source": "SecurityWeek",
@@ -552,20 +567,6 @@
       "source": "Schneier on Security",
       "category": "Independent",
       "published": "2026-12-03T12:25:37.000Z"
-    },
-    {
-      "title": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
-      "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
-      "source": "Wired Security",
-      "category": "Independent",
-      "published": "2026-12-03T12:00:00.000Z"
-    },
-    {
-      "title": "GitHub: Disruption with some GitHub services",
-      "url": "https://www.githubstatus.com/incidents/1hp0szvgfvx1",
-      "source": "GitHub Status",
-      "category": "Cloud & Outages",
-      "published": "2026-12-03T11:57:58.000Z"
     }
   ]
 }
