@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chrome is pulling trust from P-256 certificate authorities — ONES/ZEROES</title>
+<meta name="description" content="A March 2027 deadline, a quarter of new TLS certificates, and a reason Google hasn't explained.">
+<meta property="og:title" content="Chrome is pulling trust from P-256 certificate authorities — ONES/ZEROES">
+<meta property="og:description" content="A March 2027 deadline, a quarter of new TLS certificates, and a reason Google hasn't explained.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ONES/ZEROES">
+<meta name="theme-color" content="#1B1B1B">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/json" title="ONES/ZEROES news feed" href="../data/news.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/styles.css?v=4">
+<script src="../js/main.js?v=4" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap">
+<div class="masthead">
+<a class="logo" href="../" aria-label="ONES/ZEROES home">ONES<span class="slash">/</span>ZEROES</a>
+<nav class="primary-nav" id="primary-nav" aria-label="Main">
+<ul>
+<li><a href="../#latest">News</a></li>
+<li><a href="../from-the-field.html">From the Field</a></li>
+<li><a href="../#learn">Best Practices</a></li>
+<li><a href="../#learn">Security 101</a></li>
+<li><a href="../podcasts.html">Podcasts</a></li>
+<li><a href="../write-for-us.html">Write for us</a></li>
+</ul>
+</nav>
+<div class="header-actions">
+<button class="icon-btn search-toggle" type="button" aria-label="Search" aria-expanded="false" aria-controls="search-panel"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
+<button class="icon-btn menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="primary-nav"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<a class="btn" href="../#newsletter">Subscribe</a>
+</div>
+</div>
+<div class="search-panel" id="search-panel" hidden>
+<form action="https://duckduckgo.com/" method="get" role="search">
+<label class="visually-hidden" for="q">Search onesandzeroes.io</label>
+<input id="q" name="q" type="search" placeholder="Search stories, vendors, CVEs">
+<input type="hidden" name="sites" value="onesandzeroes.io">
+<button class="btn" type="submit">Search</button>
+</form>
+</div>
+
+</div>
+</header>
+<main id="main">
+<div class="wrap">
+
+<div class="article-head">
+<div class="crumbs"><a href="../index.html#latest">News</a> <span class="meta">/ Encryption · Analysis</span></div>
+<h1>Chrome is pulling trust from P-256 certificate authorities. Google hasn't said why.</h1>
+<p class="dek">A March 2027 deadline could put warning pages in front of sites using more than a quarter of new TLS certificates. The rumors say P-256 is broken. The public evidence doesn't — yet.</p>
+<div class="article-byline">
+<span class="avatar" aria-hidden="true"></span>
+<div><strong>[Author name]</strong><br><span class="meta">ONES/ZEROES · <time datetime="2026-12-05">Dec 5, 2026</time> · 6 min read</span></div>
+<div class="share">
+<a class="icon-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fonesandzeroes.io%2Farticles%2Fchrome-p256-distrust.html" aria-label="Share on LinkedIn" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+<button class="icon-btn" type="button" data-copy-link aria-label="Copy link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg></button>
+</div>
+</div>
+<p class="meta" style="margin:16px 0 0;max-width:720px"><strong>Disclosure:</strong> This article was drafted with help from Claude, an AI model made by Anthropic. It was fact-checked against the reporting and advisories linked below and edited by [Author name]. Reuters, citing the Financial Times, reported that Anthropic was one of two companies that found the underlying flaws discussed here; that report is unconfirmed.</p>
+</div>
+
+<div class="article-layout">
+<article class="prose">
+<section class="short-version" id="short">
+<h2>The short version</h2>
+<dl>
+<dt>Official line</dt><dd>Starting March 15, 2027, Chrome will stop trusting certificate chains that include a certificate authority key using ECDSA P-256. Google says it's speeding up post-quantum work because the urgency has grown — and says no practical attack on P-256 exists.</dd>
+<dt>Behind it</dt><dd>Google hasn't said why P-256 specifically, or which CAs are affected. Around it, a "P-256 is broken" rumor is moving faster than any public evidence. What's measurable: more than a quarter of last month's new TLS certificates came from P-256 issuers.</dd>
+<dt>What to do</dt><dd>Check whether any of your certificate chains include a P-256 CA key, and get a replacement chain in place well before mid-March.</dd>
+</dl>
+</section>
+
+<h2 id="change">What Chrome is changing</h2>
+<p>Google plans to "stop trusting Certification Authority (CA) keys using ECDSA P-256." From March 15, 2027, a site whose certificate chain includes a P-256 CA key will get a full-page warning in Chrome instead of loading. The trigger is the CA's key, not the site's own: a server key on P-256 doesn't set it off by itself, but an issuing intermediate on P-256 does — even if the root above it uses a stronger curve.</p>
+<p>Google says it has contacted affected CAs but hasn't published the list. That leaves site operators about three and a half months to find out whether they're on it.</p>
+
+<p class="pull">The deadline is public. The reason isn't.</p>
+
+<h2 id="why">Why P-256? What's known — and what's rumor</h2>
+<p><strong>Confirmed:</strong> earlier this week, U.S. agencies said AI companies had disclosed discoveries affecting the security of some cryptography in use, called it no immediate and widespread threat, and urged faster post-quantum moves. Google's announcement points to that urgency. It also recommends replacement chains that follow NSA's older CNSA suite — which has excluded P-256 since 2015. As The Record notes, Chrome's move may simply reflect that guidance rather than a specific known weakness.</p>
+<p><strong>Reported but unconfirmed:</strong> Reuters, citing the Financial Times, reported that OpenAI and Anthropic found the underlying flaws and that RSA is not affected; neither company responded, and the discoverers haven't been officially named. Mozilla says it hasn't received the findings but describes a substantial advance in classical cryptanalysis against at least one widely deployed public-key system.</p>
+<p><strong>Inference, not evidence:</strong> Bruce Schneier wrote that a reliable source told him P-256 was broken — while noting that cryptographers use "broken" to mean weaker than designed, not necessarily exploitable, and that he doesn't know the details. Cryptographer Filippo Valsorda read the advisory's wording as suggesting 256-bit curves are likely weaker than thought, and called that an inference. On the other side, the UK NCSC's CTO said the discovery relates to other algorithms and there's no immediate threat, and cryptographer Adam Back called the speculation "Chinese whispers."</p>
+<p>Put together: no public source shows a practical attack on P-256. Chrome is acting anyway, on a timeline measured in weeks.</p>
+
+<h2 id="scale">How big is this?</h2>
+<p>An analysis by ctlogs.dev found that 27.5% of November's new TLS certificates — 173.2 million of 629.3 million — were signed by 64 issuing CAs with P-256 keys. That covers one month and only the direct issuer, so it's a floor. Large affected issuers include Google Trust Services, ZeroSSL, SSL.com and Sectigo. A small survey by Sulat found 8 of 39 well-known sites chaining through a P-256 CA key, six of them via Google Trust Services' WE1 intermediate, whose root uses P-384 but whose own key is P-256.</p>
+<p>Cloudflare's CEO told people not to ignore it, and Cloudflare pulled its target for fully post-quantum operations forward from 2029 to the end of 2027.</p>
+
+<h2 id="decisions">Four things to do before March</h2>
+<ol class="decisions">
+<li><span><strong>Inspect your chains, not just your leaf certificates.</strong> Look at every intermediate and root your sites present. A P-384 root doesn't help if the issuing intermediate is P-256.</span></li>
+<li><span><strong>Ask your CA directly.</strong> Google has told the affected CAs; your CA can tell you whether you're on a P-256 chain and what it's moving you to.</span></li>
+<li><span><strong>Pick the replacement deliberately.</strong> Let's Encrypt uses 384-bit ECDSA for its roots and intermediates; Google Trust Services now defaults to RSA under GTS R1. Choose a chain with no P-256 CA key anywhere in it.</span></li>
+<li><span><strong>Don't stop at certificates.</strong> Enable hybrid post-quantum key exchange (X25519MLKEM768) where your stack supports it, and move server keys off P-256. Neither fixes the chain problem, but both are where this is heading.</span></li>
+</ol>
+
+<h2 id="open">Still unanswered</h2>
+<ul>
+<li>Which Chrome versions and platforms enforce it, and whether users can click through.</li>
+<li>Whether enterprises get exceptions, and how certificates issued before the deadline are treated.</li>
+<li>The full list of affected CAs.</li>
+<li>What, exactly, was discovered.</li>
+</ul>
+
+<section class="sources">
+<h2>Sources</h2>
+<ul>
+<li><a href="https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html">The Hacker News — Google Chrome to Distrust P-256 CA Keys in March 2027</a></li>
+<li><a href="https://therecord.media/cryptography-google-chrome-security">The Record — Chrome to ditch widely used cryptography as rumors of 'break' circulate</a></li>
+<li><a href="https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/">BleepingComputer — Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings</a></li>
+<li><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/">ONCD, NSA and CISA — Joint statement on recent advances in cryptographic capabilities</a></li>
+</ul>
+</section>
+</article>
+
+<aside class="rail">
+<nav aria-label="In this story">
+<h2>In this story</h2>
+<ul><li><a href="#short">The short version</a></li><li><a href="#change">What Chrome is changing</a></li><li><a href="#why">Why P-256?</a></li><li><a href="#scale">How big is this?</a></li><li><a href="#decisions">Four things to do</a></li><li><a href="#open">Still unanswered</a></li></ul>
+</nav>
+<section>
+<h2>Related</h2>
+<ul><li><a href="rsa-2048-rumor.html">No, AES-256 wasn't broken — and neither was RSA-2048</a></li><li><a href="node-two-releases.html">Node.js: a bug that can leak your private keys</a></li><li><a href="https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards" target="_blank" rel="noopener">NIST post-quantum standards</a></li></ul>
+</section>
+<form class="newsletter" data-endpoint="/api/subscribe" data-success="You're in. Watch your inbox for Field Notes.">
+<h2>Field Notes, daily.</h2>
+<p>The news, one story from the field and one best practice.</p>
+<label for="nl-email-chro">Work email</label>
+<input id="nl-email-chro" name="email" type="email" autocomplete="email" required>
+<input type="text" name="website" tabindex="-1" autocomplete="off" class="visually-hidden" aria-hidden="true">
+<button class="btn" type="submit">Subscribe</button>
+<div class="form-note" role="status"></div>
+</form>
+</aside>
+</div>
+
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<div class="footer-grid">
+<div><a class="logo" href="../">ONES<span class="slash">/</span>ZEROES</a><p>Security news, stories from the field and best practices.</p></div>
+<div><h2>Read</h2><ul><li><a href="../#latest">News</a></li><li><a href="../from-the-field.html">From the Field</a></li><li><a href="../#learn">Best Practices</a></li><li><a href="../#learn">Security 101</a></li><li><a href="../podcasts.html">Podcasts</a></li></ul></div>
+<div><h2>Join</h2><ul><li><a href="../write-for-us.html">Write for us</a></li><li><a href="../#newsletter">Newsletter</a></li><li><a href="mailto:tips@onesandzeroes.io">Send a tip</a></li></ul></div>
+<div><h2>About</h2><ul><li><a href="../write-for-us.html#guidelines">Editorial guidelines</a></li><li><a href="../data/news.json">News feed (JSON)</a></li><li><a href="mailto:hello@onesandzeroes.io">Contact</a></li><li><a href="../privacy.html">Privacy</a></li></ul></div>
+</div>
+<div class="footer-bottom">© <span id="year">2026</span> onesandzeroes.io · Aggregated headlines link to and credit their original publishers.</div>
+</div>
+</footer>
+</body>
+</html>
