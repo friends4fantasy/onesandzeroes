@@ -60,8 +60,12 @@
   document.querySelectorAll('.cover-carousel').forEach(function (box) {
     var slides = Array.prototype.slice.call(box.querySelectorAll('.cover-slide'));
     var dots = Array.prototype.slice.call(box.querySelectorAll('.cover-dot'));
-    if (slides.length < 2) return;
-    var cur = 0;
+    var toggle = box.querySelector('[data-cover-toggle]');
+    if (slides.length < 2) { if (toggle) toggle.hidden = true; return; }
+    var cur = 0, timer = null, hovering = false, focused = false;
+    var interval = parseInt(box.getAttribute('data-interval'), 10) || 7000;
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var paused = reduce; /* respect reduced-motion: start paused */
     function show(n) {
       cur = (n + slides.length) % slides.length;
       slides.forEach(function (s, i) {
@@ -75,14 +79,36 @@
         if (i === cur) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current');
       });
     }
-    box.querySelector('[data-cover-prev]').addEventListener('click', function () { show(cur - 1); });
-    box.querySelector('[data-cover-next]').addEventListener('click', function () { show(cur + 1); });
-    dots.forEach(function (d) { d.addEventListener('click', function () { show(parseInt(d.getAttribute('data-cover-go'), 10)); }); });
+    function stop() { if (timer) { clearInterval(timer); timer = null; } }
+    function start() {
+      stop();
+      if (paused || hovering || focused || document.hidden) return;
+      timer = setInterval(function () { show(cur + 1); }, interval);
+    }
+    function setPaused(p) {
+      paused = p;
+      if (toggle) {
+        toggle.setAttribute('aria-pressed', String(p));
+        toggle.setAttribute('aria-label', p ? 'Play cover stories' : 'Pause cover stories');
+      }
+      start();
+    }
+    box.querySelector('[data-cover-prev]').addEventListener('click', function () { show(cur - 1); start(); });
+    box.querySelector('[data-cover-next]').addEventListener('click', function () { show(cur + 1); start(); });
+    dots.forEach(function (d) { d.addEventListener('click', function () { show(parseInt(d.getAttribute('data-cover-go'), 10)); start(); }); });
+    if (toggle) toggle.addEventListener('click', function () { setPaused(!paused); });
+    box.addEventListener('mouseenter', function () { hovering = true; stop(); });
+    box.addEventListener('mouseleave', function () { hovering = false; start(); });
+    /* Pause while a story link has focus (someone is reading); focus on the controls doesn't count. */
+    box.addEventListener('focusin', function (e) { focused = !e.target.closest('.cover-controls'); if (focused) stop(); else start(); });
+    box.addEventListener('focusout', function (e) { if (!box.contains(e.relatedTarget)) { focused = false; start(); } });
+    document.addEventListener('visibilitychange', start);
     box.addEventListener('keydown', function (e) {
       if (e.target.closest('a')) return;
       if (e.key === 'ArrowRight') { e.preventDefault(); show(cur + 1); }
       if (e.key === 'ArrowLeft') { e.preventDefault(); show(cur - 1); }
     });
+    setPaused(paused);
   });
 
   /* ---------- Topic filters (section pages) ---------- */
