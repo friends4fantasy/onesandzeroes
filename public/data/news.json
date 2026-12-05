@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-05T00:43:28.899Z",
+  "updated": "2026-12-05T01:00:17.692Z",
   "count": 80,
   "items": [
+    {
+      "title": "Kaspersky uncovers new HiveMind backdoor targeting Russia and Belarus",
+      "url": "https://securityaffairs.com/204682/malware/kaspersky-uncovers-new-hivemind-backdoor-targeting-russia-and-belarus.html",
+      "source": "Security Affairs",
+      "category": "News",
+      "published": "2026-12-04T22:34:20.000Z"
+    },
     {
       "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
       "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
@@ -29,6 +36,13 @@
       "source": "The Record",
       "category": "News",
       "published": "2026-12-04T21:00:00.000Z"
+    },
+    {
+      "title": "U.S. CISA adds Acronis Backup flaw to its Known Exploited Vulnerabilities catalog",
+      "url": "https://securityaffairs.com/204669/hacking/u-s-cisa-adds-acronis-backup-flaw-to-its-known-exploited-vulnerabilities-catalog.html",
+      "source": "Security Affairs",
+      "category": "News",
+      "published": "2026-12-04T20:53:27.000Z"
     },
     {
       "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
@@ -116,6 +130,13 @@
       "published": "2026-12-04T16:16:11.000Z"
     },
     {
+      "title": "DoorDash uncovered cyberattack in November that employed automated AI tools",
+      "url": "https://www.cybersecuritydive.com/news/doordash-november-cyberattack-automated-ai-tools/876429/",
+      "source": "Cybersecurity Dive",
+      "category": "News",
+      "published": "2026-12-04T15:42:18.000Z"
+    },
+    {
       "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
       "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
       "source": "SecurityWeek",
@@ -151,6 +172,13 @@
       "published": "2026-12-04T14:46:00.000Z"
     },
     {
+      "title": "Operation Silent Payout: hackers steal $265,000 through legitimate payment systems",
+      "url": "https://securityaffairs.com/204654/cyber-crime/operation-silent-payout-hackers-steal-265000-through-legitimate-payment-systems.html",
+      "source": "Security Affairs",
+      "category": "News",
+      "published": "2026-12-04T14:45:09.000Z"
+    },
+    {
       "title": "F5 to buy AI agent security firm Zenity for about $700 million",
       "url": "https://cyberscoop.com/f5-to-acquire-zenity-ai-agent-security/",
       "source": "CyberScoop",
@@ -184,6 +212,13 @@
       "source": "The Register",
       "category": "Independent",
       "published": "2026-12-04T14:01:00.000Z"
+    },
+    {
+      "title": "Iran-linked hackers renew targeting of water, energy utilities",
+      "url": "https://www.cybersecuritydive.com/news/iran-cyberattacks-water-energy/876333/",
+      "source": "Cybersecurity Dive",
+      "category": "News",
+      "published": "2026-12-04T14:00:00.000Z"
     },
     {
       "title": "ClickFix Incident Response: A No-Shame Playbook | Huntress",
@@ -268,6 +303,13 @@
       "source": "SecurityWeek",
       "category": "News",
       "published": "2026-12-04T11:34:01.000Z"
+    },
+    {
+      "title": "Zimbra Flaws Let Attackers Hijack Mailboxes and Bypass Password Resets",
+      "url": "https://securityaffairs.com/204630/hacking/zimbra-flaws-let-attackers-hijack-mailboxes-and-bypass-password-resets.html",
+      "source": "Security Affairs",
+      "category": "News",
+      "published": "2026-12-04T11:31:43.000Z"
     },
     {
       "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
@@ -361,6 +403,13 @@
       "published": "2026-12-04T02:30:11.000Z"
     },
     {
+      "title": "EU Commission IT Outage Leaves Thousands Unable to Work",
+      "url": "https://securityaffairs.com/204621/security/eu-commission-it-outage-leaves-thousands-unable-to-work.html",
+      "source": "Security Affairs",
+      "category": "News",
+      "published": "2026-12-03T23:30:28.000Z"
+    },
+    {
       "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
       "url": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/",
       "source": "Unit 42",
@@ -438,6 +487,27 @@
       "published": "2026-12-03T17:17:13.000Z"
     },
     {
+      "title": "UK to enact ransomware payments ban for public sector and critical infrastructure",
+      "url": "https://www.cybersecuritydive.com/news/uk-ransomware-payments-ban-public-sector-critical-infrastructure/876283/",
+      "source": "Cybersecurity Dive",
+      "category": "News",
+      "published": "2026-12-03T15:47:02.000Z"
+    },
+    {
+      "title": "Foxconn confirms cyberattack following threat actor breach claim",
+      "url": "https://www.cybersecuritydive.com/news/foxconn-cyberattack-threat-actor-breach-claim/876277/",
+      "source": "Cybersecurity Dive",
+      "category": "News",
+      "published": "2026-12-03T15:24:14.000Z"
+    },
+    {
+      "title": "Cybersecurity experts urge calm as government encryption warnings spark confusion",
+      "url": "https://www.cybersecuritydive.com/news/ai-encryption-quantum-nsa-cisa-oncd-cryptography-warnings/876273/",
+      "source": "Cybersecurity Dive",
+      "category": "News",
+      "published": "2026-12-03T15:19:01.000Z"
+    },
+    {
       "title": "M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations",
       "url": "https://www.huntress.com/blog/device-code-phishing-m365-registrations",
       "source": "Huntress",
@@ -473,6 +543,13 @@
       "published": "2026-12-03T11:00:00.000Z"
     },
     {
+      "title": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia",
+      "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
+      "source": "Securelist",
+      "category": "Threat intel",
+      "published": "2026-12-03T07:00:00.000Z"
+    },
+    {
       "title": "Perspectives on the Cryptographic Threat Horizon",
       "url": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/",
       "source": "Unit 42",
@@ -485,83 +562,6 @@
       "source": "Wired Security",
       "category": "Independent",
       "published": "2026-12-02T21:48:35.000Z"
-    },
-    {
-      "title": "Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers",
-      "url": "https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/",
-      "source": "Wired Security",
-      "category": "Independent",
-      "published": "2026-12-02T19:33:33.000Z"
-    },
-    {
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-      "source": "Krebs on Security",
-      "category": "Independent",
-      "published": "2026-12-02T15:17:48.000Z"
-    },
-    {
-      "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
-      "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
-      "source": "Unit 42",
-      "category": "Threat intel",
-      "published": "2026-12-02T15:00:42.000Z"
-    },
-    {
-      "title": "The 'Dataset Farmers' Market' is Bushwick’s Answer to AI Slop",
-      "url": "https://www.404media.co/dataset-farmers-market-bushwick/",
-      "source": "404 Media",
-      "category": "Independent",
-      "published": "2026-12-02T14:40:21.000Z"
-    },
-    {
-      "title": "Access granted: Backstage at an ARTEX financial campaign",
-      "url": "https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign",
-      "source": "Sophos X-Ops",
-      "category": "Threat intel",
-      "published": "2026-12-02T00:00:00.000Z"
-    },
-    {
-      "title": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
-      "url": "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/",
-      "source": "Cisco Talos",
-      "category": "Threat intel",
-      "published": "2026-12-01T11:00:00.000Z"
-    },
-    {
-      "title": "SUPPORT CYBER JOURNALISM",
-      "url": "https://www.404media.co/support-cyber-journalism/",
-      "source": "404 Media",
-      "category": "Independent",
-      "published": "2026-11-30T15:49:03.000Z"
-    },
-    {
-      "title": "Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis",
-      "url": "https://www.troyhunt.com/weekly-update-532/",
-      "source": "Troy Hunt",
-      "category": "Independent",
-      "published": "2026-11-30T04:14:45.000Z"
-    },
-    {
-      "title": "Here's Why Data Breach Disclosure is so Hard: Lessons from Hundreds of Emails with Hacked Companies",
-      "url": "https://www.troyhunt.com/heres-why-data-breach-disclosure-is-so-hard-lessons-from-hundreds-of-emails-with-hacked-companies/",
-      "source": "Troy Hunt",
-      "category": "Independent",
-      "published": "2026-11-23T07:58:47.000Z"
-    },
-    {
-      "title": "Proof-of-concept exploit code available for Ghostscript ‘Upload2Shell’ vulnerability (CVE-2026-125396)",
-      "url": "https://www.sophos.com/en-us/blog/proof-of-concept-available-for-ghostscript-upload2shell",
-      "source": "Sophos X-Ops",
-      "category": "Threat intel",
-      "published": "2026-11-23T00:00:00.000Z"
-    },
-    {
-      "title": "Weekly Update 531: Optimizely. Script Dependencies & Third Parties",
-      "url": "https://www.troyhunt.com/weekly-update-531/",
-      "source": "Troy Hunt",
-      "category": "Independent",
-      "published": "2026-11-22T05:24:12.000Z"
     }
   ]
 }
