@@ -1,7 +1,49 @@
 {
-  "updated": "2026-12-05T01:02:31.481Z",
+  "updated": "2026-12-05T12:09:58.185Z",
   "count": 80,
   "items": [
+    {
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "source": "The Hacker News",
+      "category": "News",
+      "published": "2026-12-05T11:17:01.000Z"
+    },
+    {
+      "title": "The State of Cybersecurity in the Age of AI",
+      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "source": "The Hacker News",
+      "category": "News",
+      "published": "2026-12-05T11:16:48.000Z"
+    },
+    {
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "source": "The Hacker News",
+      "category": "News",
+      "published": "2026-12-05T11:04:59.000Z"
+    },
+    {
+      "title": "U.S. CISA adds Microsoft Azure API and Ping Identity PingIDM flaws to its Known Exploited Vulnerabilities catalog",
+      "url": "https://securityaffairs.com/204704/hacking/u-s-cisa-adds-microsoft-azure-api-and-ping-identity-pingidm-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+      "source": "Security Affairs",
+      "category": "News",
+      "published": "2026-12-05T11:01:05.000Z"
+    },
+    {
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "source": "The Hacker News",
+      "category": "News",
+      "published": "2026-12-05T05:55:22.000Z"
+    },
+    {
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "source": "The Hacker News",
+      "category": "News",
+      "published": "2026-12-05T05:51:09.000Z"
+    },
     {
       "title": "Kaspersky uncovers new HiveMind backdoor targeting Russia and Belarus",
       "url": "https://securityaffairs.com/204682/malware/kaspersky-uncovers-new-hivemind-backdoor-targeting-russia-and-belarus.html",
@@ -35,6 +77,13 @@
       "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
       "source": "The Record",
       "category": "News",
+      "published": "2026-12-04T21:00:00.000Z"
+    },
+    {
+      "title": "Huntress Selected to Help Protect America's Critical Infrastructure",
+      "url": "https://www.huntress.com/blog/huntress-blue-team-resilient-si",
+      "source": "Huntress",
+      "category": "Threat intel",
       "published": "2026-12-04T21:00:00.000Z"
     },
     {
@@ -312,13 +361,6 @@
       "published": "2026-12-04T11:31:43.000Z"
     },
     {
-      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-      "source": "The Hacker News",
-      "category": "News",
-      "published": "2026-12-04T11:01:47.000Z"
-    },
-    {
       "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
       "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
       "source": "SecurityWeek",
@@ -338,13 +380,6 @@
       "source": "SecurityWeek",
       "category": "News",
       "published": "2026-12-04T10:42:06.000Z"
-    },
-    {
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "source": "The Hacker News",
-      "category": "News",
-      "published": "2026-12-04T09:56:39.000Z"
     },
     {
       "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
@@ -368,27 +403,6 @@
       "published": "2026-12-04T08:02:45.000Z"
     },
     {
-      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-      "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-      "source": "The Hacker News",
-      "category": "News",
-      "published": "2026-12-04T07:26:58.000Z"
-    },
-    {
-      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-      "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-      "source": "The Hacker News",
-      "category": "News",
-      "published": "2026-12-04T07:08:57.000Z"
-    },
-    {
-      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-      "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-      "source": "The Hacker News",
-      "category": "News",
-      "published": "2026-12-04T04:19:14.000Z"
-    },
-    {
       "title": "ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)",
       "url": "https://isc.sans.edu/diary/rss/33574",
       "source": "SANS Internet Storm Center",
@@ -401,13 +415,6 @@
       "source": "GitHub Status",
       "category": "Cloud & Outages",
       "published": "2026-12-04T02:30:11.000Z"
-    },
-    {
-      "title": "EU Commission IT Outage Leaves Thousands Unable to Work",
-      "url": "https://securityaffairs.com/204621/security/eu-commission-it-outage-leaves-thousands-unable-to-work.html",
-      "source": "Security Affairs",
-      "category": "News",
-      "published": "2026-12-03T23:30:28.000Z"
     },
     {
       "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
@@ -506,13 +513,6 @@
       "source": "Cybersecurity Dive",
       "category": "News",
       "published": "2026-12-03T15:19:01.000Z"
-    },
-    {
-      "title": "M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations",
-      "url": "https://www.huntress.com/blog/device-code-phishing-m365-registrations",
-      "source": "Huntress",
-      "category": "Threat intel",
-      "published": "2026-12-03T14:00:00.000Z"
     },
     {
       "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
