@@ -152,6 +152,11 @@ main { display: block; padding: 28px 0 72px; }
 .cover-dots { display: flex; gap: 8px; }
 .cover-dot { width: 28px; height: 6px; padding: 0; border: 0; background: #4E493F; cursor: pointer; }
 .cover-dot.is-active { background: var(--signal-light); }
+.cover-pause { margin-left: auto; }
+.cover-pause .i-play { display: none; }
+.cover-pause[aria-pressed="true"] .i-play { display: block; }
+.cover-pause[aria-pressed="true"] .i-pause { display: none; }
+@media (max-width: 760px) { .cover-dot { width: 18px; } .cover-controls { gap: 10px; } }
 
 .latest { flex: 1 1 340px; min-width: 0; }
 .latest h2 { margin: 0; font-family: var(--font-display); font-size: 22px; font-weight: 800; }
