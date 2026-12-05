@@ -15,8 +15,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="./css/styles.css?v=2">
-<script src="./js/main.js?v=2" defer></script>
+<link rel="stylesheet" href="./css/styles.css?v=3">
+<script src="./js/main.js?v=3" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -62,12 +62,33 @@
 <div class="wrap">
 
 <section class="cover-row" aria-label="Top stories">
-<article class="cover">
+<div class="cover cover-carousel" role="region" aria-roledescription="carousel" aria-label="Cover stories">
+<div class="cover-slides">
+<article class="cover-slide is-active" aria-roledescription="slide" aria-label="1 of 3">
+<div class="kicker">Cover story · Vulnerabilities</div>
+<h1><a href="articles/php-aftershock.html">PHP's emergency fix opened a new hole. Here's what matters in the 18-flaw aftershock.</a></h1>
+<p>October's PHP2Shell patch was built in a hurry. Four weeks later, PHP fixed 18 more flaws — one reachable only because of that patch.</p>
+<div class="meta">[Author name] · 5 min read</div>
+</article>
+<article class="cover-slide" aria-roledescription="slide" aria-label="2 of 3" aria-hidden="true" inert>
+<div class="kicker">Cover story · Vulnerabilities</div>
+<h1><a href="articles/node-two-releases.html">Node.js: one bug exploited within a week, another that can leak your private keys.</a></h1>
+<p>Node2Shell's fix sat in public code for eight months before Node shipped it. Then came a bug that can hand TLS private keys to strangers.</p>
+<div class="meta">[Author name] · 5 min read</div>
+</article>
+<article class="cover-slide" aria-roledescription="slide" aria-label="3 of 3" aria-hidden="true" inert>
 <div class="kicker">Cover story · Analysis</div>
 <h1><a href="articles/rsa-2048-rumor.html">No, AES-256 wasn't broken — and neither was RSA-2048. Here's what actually changed.</a></h1>
 <p>A viral rumor said an AI lab had cracked the encryption behind most of the web. It hadn't. The government statements that followed are the real story.</p>
 <div class="meta">[Author name] · 6 min read</div>
 </article>
+</div>
+<div class="cover-controls">
+<button class="cover-btn" type="button" data-cover-prev aria-label="Previous cover story"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+<div class="cover-dots" role="group" aria-label="Choose a cover story"><button type="button" class="cover-dot is-active" data-cover-go="0" aria-label="Cover story 1" aria-current="true"></button><button type="button" class="cover-dot" data-cover-go="1" aria-label="Cover story 2"></button><button type="button" class="cover-dot" data-cover-go="2" aria-label="Cover story 3"></button></div>
+<button class="cover-btn" type="button" data-cover-next aria-label="Next cover story"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+</div>
 
 <div class="latest" id="latest">
 <h2>Latest</h2>
